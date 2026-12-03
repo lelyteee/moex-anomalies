@@ -54,6 +54,23 @@ Biggest since 2023 that I didn't see in the news:
 
 When: 30 in the morning (06:00–07:59 UTC, the first hours of trading), 25 in the evening session (16:00+), 33 in the rest of the day. The morning and the evening are short and thin, so they get more spikes per hour than the middle of the day.
 
+## What happens after a sharp move?
+
+I used the same five instruments and the price thresholds from the detector above. A move had to reach 0.7% and 20× the typical minute move for that instrument and month. I kept minutes with trades and left the subsequent price and the relative volume out of the selection. I skipped the first five minutes of each session and the rate decision window. I kept the first move per instrument, then skipped the next ten minutes. I required observed closes at +1, +5 and +10 minutes on the same day. That left **171 moves on 103 dates** in the 2023–Nov 2026 archive.
+
+| Where the price was relative to its pre-jump close | +1 min | +5 min | +10 min |
+|---|---:|---:|---:|
+| Back within a third of the original jump | 61 | **82** | 75 |
+| Still at least two thirds of the jump in the same direction | 63 | **46** | 47 |
+| Still between one and two thirds of the jump in the same direction | 43 | 34 | 37 |
+| More than a third of the jump in the opposite direction | 4 | 9 | 12 |
+
+At +5 minutes, the price was back within a third for **42 of 110** moves of 0.7% to under 1%, **29 of 49** moves of 1% to under 2%, and **11 of 12** moves of 2% or more. The 12 biggest moves came from 11 dates.
+
+Volume was at least 5× the daily median minute in **159 of 171** cases. The price was back within a third at +5 minutes in 80 of those 159 cases and in 2 of the 12 cases below 5×. There were few comparable moves in the lower-volume group, so this sample leaves the contribution of volume unclear. The volume comparison was prompted by [Agaev’s article on abnormal volume](https://habr.com/ru/articles/1112864/).
+
+Run `python scripts/flash.py jump_outcomes` on the local minute archive. Raw data: [jump_outcomes.csv](raw/jump_outcomes.csv).
+
 ## Was the market thin right before?
 
 I have no order book history, only candles. So: volume in the 10 minutes before each spike vs the same clock time on other days of that month, and minutes without any trade. Step `before`, raw: [`before.txt`](raw/before.txt).
@@ -75,6 +92,8 @@ Money that traded in the spike minute (volume × 1000 × price, a lot is 1000 un
 - Median spike minute: **0.5 bn rubles**. Dollar futures −8.3% on 28 Apr 2026: 1.1 bn. The biggest, dollar spot +5.6% on 16 Jan 2024: 13 bn.
 - That's the whole minute, not one player, others trade in it too. So in a thin minute moving the dollar by a few % takes less than a billion rubles. For a big bank or a fund that's not much. The anomaly is really holes in liquidity.
 - 10 minutes later the price is about where it was before (median 0.19%). The spike tells nothing about where the price goes.
+
+Minute candles show how much traded. To measure how much was available at quoted prices just before a spike, I would need an order book recording from that moment. [Agaev’s opening auction example](https://habr.com/ru/articles/1112864/) illustrates the difference.
 
 Who wins and who loses: whoever hit the book with a market order sold at 68.6 instead of 74.8 (28 Apr 2026), about 6 mln rubles lost per 1 mln dollars filled like that. Whoever had limit orders deep in the book bought cheap and could sell back a minute later. Three stories fit this:
 

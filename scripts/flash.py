@@ -1,19 +1,18 @@
 # One-minute spikes: the price jumps and comes back within a minute or two.
 # Known cases from the news + 24.10.2025 from high/low. For every case: minute candles of the whole day
 # for the instrument that jumped, its neighbours and RVI (volatility index). Times UTC.
-# Steps: "download" needs the token, "cases" and "rvi" only read data/flash/.
+# "download" and "history" need a token. The other steps read local data.
 from t_tech.invest import Client, CandleInterval
 from t_tech.invest.schemas import CandleSource
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 import os
+import sys
 import time
 import pandas
 from dotenv import load_dotenv
 
-load_dotenv()
-token = os.environ["T_INVEST_TOKEN"]
-
-# all steps: "download", "cases", "rvi", "history", "detect", "before", "cost"
+# all steps: "download", "cases", "rvi", "history", "detect", "before", "cost", "jump_outcomes"
 steps = ["detect"]
 
 # date, time of the spike (UTC, "" = find it), main instrument, the rest to compare
@@ -40,7 +39,8 @@ def pct(a, b):
 def step_download():
     os.makedirs("data/flash", exist_ok=True)
     uids = {}
-    with Client(token) as client:
+    load_dotenv()
+    with Client(os.environ["T_INVEST_TOKEN"]) as client:
         for day, hm, main, rest in cases:
             for ticker in [main] + rest:
                 path = f"data/flash/{day}_{ticker}.csv"
@@ -168,7 +168,8 @@ def step_history():
     # months that already have a file are skipped (the current month is always downloaded again)
     os.makedirs("data/flash/history", exist_ok=True)
     this_month = f"{datetime.now(timezone.utc):%Y-%m}"
-    with Client(token) as client:
+    load_dotenv()
+    with Client(os.environ["T_INVEST_TOKEN"]) as client:
         for ticker in history:
             uid = ""
             for u in client.instruments.find_instrument(query=ticker).instruments:
@@ -400,5 +401,81 @@ def step_cost():
     out.close()
 
 
-for s in steps:
-    globals()[f"step_{s}"]()
+def step_jump_outcomes():
+    decisions = set(pandas.read_csv("data/cb_kir_decisions.csv")["date"])
+    horizons = (1, 5, 10)
+    outcomes = []
+
+    for ticker in history:
+        files = sorted(Path("data/flash/history").glob(f"{ticker}_????-??.csv"))
+        if not files:
+            raise FileNotFoundError(f"No minute history for {ticker} in data/flash/history")
+        candles = pandas.concat(
+            (pandas.read_csv(path, dtype={col: float for col in ("high", "low", "close", "volume")})
+             for path in files),
+            ignore_index=True,
+        ).sort_values(["day", "time"], ignore_index=True)
+        if candles.duplicated(["day", "time"]).any():
+            raise ValueError(f"Duplicate minute candles for {ticker}")
+
+        day = candles["day"]
+        clock = candles["time"]
+        minute = clock.str[:2].astype(int) * 60 + clock.str[3:].astype(int)
+        previous_close = candles["close"].groupby(day).shift().where(lambda close: close > 0)
+        gap = minute.groupby(day).diff()
+        session_start = gap.isna() | gap.gt(5)
+        since_start = candles.groupby(session_start.cumsum()).cumcount()
+
+        up = (candles["high"] / previous_close - 1) * 100
+        down = (candles["low"] / previous_close - 1) * 100
+        jump = up.where(up.abs() >= down.abs(), down)
+        close_move = (candles["close"] / previous_close - 1) * 100
+        usual_move = close_move.abs().where(candles["volume"] > 0).groupby(day.str[:7]).transform("median")
+        at_decision = day.isin(decisions) & clock.between("10:25", "11:00")
+
+        eligible = (
+            day.ge("2023-01-01") & gap.eq(1) & since_start.ge(5) & ~at_decision
+            & candles["volume"].gt(0) & jump.abs().ge(0.7) & jump.abs().ge(20 * usual_move)
+        )
+        candidates = candles.loc[eligible, ["day", "time"]].copy()
+        candidates["minute"] = minute.loc[eligible]
+        keep = []
+        for _, trading_day in candidates.groupby("day", sort=False):
+            last = -11
+            for index, event_minute in trading_day["minute"].items():
+                if event_minute - last > 10:
+                    keep.append(index)
+                    last = event_minute
+
+        events = candidates.loc[keep].copy()
+        events.insert(0, "ticker", ticker)
+        events["jump_pct"] = jump.loc[keep]
+        events["volume"] = candles.loc[keep, "volume"].astype(int)
+        day_median_volume = candles["volume"].groupby(day).transform("median").clip(lower=1)
+        events["volume_x"] = candles.loc[keep, "volume"] / day_median_volume.loc[keep]
+        prev = previous_close.loc[keep].to_numpy()
+        close_by_minute = candles["close"].set_axis(pandas.MultiIndex.from_arrays([day, minute]))
+        for minutes in horizons:
+            targets = pandas.MultiIndex.from_arrays([events["day"], events["minute"] + minutes])
+            after = close_by_minute.reindex(targets).to_numpy()
+            events[f"move_{minutes}m_pct"] = (after / prev - 1) * 100
+        events = events.dropna(subset=[f"move_{minutes}m_pct" for minutes in horizons]).copy()
+        for minutes in horizons:
+            remaining = events[f"move_{minutes}m_pct"] / events["jump_pct"]
+            events[f"outcome_{minutes}m"] = (
+                pandas.Series("partial", index=events.index)
+                .mask(remaining.abs() <= 1 / 3, "returned")
+                .mask(remaining >= 2 / 3, "held")
+                .mask(remaining < -1 / 3, "opposite")
+            )
+        outcomes.append(events.drop(columns="minute"))
+
+    result = pandas.concat(outcomes, ignore_index=True).sort_values(["day", "time", "ticker"])
+    output = Path("results/flash/raw/jump_outcomes.csv")
+    result.to_csv(output, index=False)
+    print(f"{len(result)} moves on {result['day'].nunique()} dates written to {output}")
+
+
+if __name__ == "__main__":
+    for s in sys.argv[1:] or steps:
+        globals()[f"step_{s}"]()
