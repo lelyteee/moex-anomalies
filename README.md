@@ -1,45 +1,32 @@
 # moex-anomalies
 
-Research on anomalies and possible manipulation in Moscow Exchange equities.
+Research on market reactions and price anomalies on the Moscow Exchange.
 AI360, HSE University.
 
-## Goals
+## What I did
 
-Build a pipeline that detects unusual trading activity on MOEX and study what follows it.
+- Built a calendar of Bank of Russia rate decisions and collected minute and five-second market data from T-Invest.
+- Measured how stocks, government bonds, and currencies moved around rate releases. Compared the same time windows on announcement days and ordinary Fridays, and checked how much individual meetings affected the results.
+- Built a detector for short price spikes in five spot and futures instruments. Then ran a separate analysis where a jump could qualify regardless of whether it later reversed.
 
-- Unusual daily and hourly volumes
-- Large buys and sells, with and without a later price reversal
-- Detection methods: statistical thresholds, Isolation Forest, Local Outlier Factor
+## Main findings
 
-## Research questions
+- **Rate decisions move the market much more in the first minute than they used to.** The average absolute first-minute move in IMOEX rose from **0.05% to 0.73%** when comparing the periods before and after July 2023. The first-hour move grew about **2.5×**. [Key rate results](results/key_rate/)
+- **Trading picks up before the release.** Across the windows I tested, pre-release moves gave little evidence that the market was consistently moving in the direction it would take after the announcement. [Before the decision](results/pre_decision/)
+- **Developers react more strongly than usual.** Their first-hour sensitivity to IMOEX was **2.11** on decision days and **1.26** on control days. The oil and gas group had nearly the same sensitivity on both. [Sector results](results/sectors/)
+- **Sharp jumps have several outcomes.** Of **171 moves** on **103 dates**, **82** were back within one third of the original jump after five minutes, while **46** still held at least two thirds in the original direction. Comparable jumps at lower volume were too scarce to isolate the contribution of volume. [Jump analysis](results/flash/)
 
-- Do signs of insider trading appear before material disclosures?
-- Are there sharp moves or squeezes around key rate decisions?
-- Are low-liquidity stocks more exposed to manipulation?
-- How does the price behave after an anomaly, and over what horizon?
+The controls, bootstrap, and other checks are described in [METHODS.md](METHODS.md).
 
-## Current work
+## Results by topic
 
-| Topic | What | Status |
-|---|---|---|
-| [key_rate](results/key_rate/) | how IMOEX reacts to Bank of Russia decisions, minute by minute | done |
-| [pre_decision](results/pre_decision/) | week and morning before the decision, bonds as a surprise measure, banks | done |
-| [sectors](results/sectors/) | who reacts to the rate the most: developers 2×, oil and gas below 1 | done |
-| [flash](results/flash/) | one-minute spikes in currency and futures: about once a month, cheap, stop hunt candidates | done (currency and futures) |
-| [currency](results/currency/) | ruble around the key rate, the tax week and the Minfin announcement | done |
-
-## What holds so far
-
-I rechecked the main results with separate code and stricter controls.
-
-- **Holds.** Since mid-2023 the reaction to the key rate is much bigger and almost instant: in 2025–2026 the first minute is about 90% of the first hour.
-- **Holds, but smaller.** Bonds and stocks move together after the decision, corr somewhere 0.7–0.9, not one clean number: 20 Dec 2024 alone does a lot of it.
-- **Nothing found.** No sign that someone trades in the right direction before 10:30, not in the index, banks or developers. Volume before the release goes up, but it doesn't guess where the price goes. No US-style rise before the decision either.
-- **Didn't hold.** "The press conference sets the direction for the next days" and "the ruble stopped reacting to the rate after 2023". Both looked nice, both were too weak.
-
-How I compute things and why (bootstrap, controls, placebo etc): [`METHODS.md`](METHODS.md)
-
-Rules for new meetings, written before I see them: [`PREREG.md`](PREREG.md)
+| Topic | What I measured |
+| --- | --- |
+| [Key rate](results/key_rate/) | Size and speed of the IMOEX reaction to rate decisions |
+| [Before and around the decision](results/pre_decision/) | Pre-release movements, stocks and government bonds, and the press conference |
+| [Sectors](results/sectors/) | How different groups of stocks move relative to IMOEX |
+| [Flash spikes](results/flash/) | One-minute jumps and what prices do afterward |
+| [Currency](results/currency/) | The ruble around rate decisions, tax dates, and Minfin announcements |
 
 ## Structure
 
@@ -62,9 +49,6 @@ results/pre_decision/         week before, bonds, banks, press conference
 results/sectors/              which sectors react to the rate
 results/flash/                one-minute spikes
 results/currency/             ruble around scheduled events
-results/after_decision/       days after the decision (soon)
-results/cpi_wednesday/        weekly inflation on Wednesdays (soon)
-results/stocks/               single stocks (soon)
 ```
 
 ## Run
