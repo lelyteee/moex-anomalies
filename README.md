@@ -3,6 +3,8 @@
 Research on market reactions and price anomalies on the Moscow Exchange.
 AI360, HSE University.
 
+**Research note (English):** [PDF](paper/moex-anomalies.pdf)
+
 ## What I did
 
 - Built a calendar of Bank of Russia rate decisions and collected minute and five-second market data from T-Invest.
@@ -26,7 +28,7 @@ The controls, bootstrap, and other checks are described in [METHODS.md](METHODS.
 | [Before and around the decision](results/pre_decision/) | Pre-release movements, stocks and government bonds, and the press conference |
 | [Sectors](results/sectors/) | How different groups of stocks move relative to IMOEX |
 | [Flash spikes](results/flash/) | One-minute jumps and what prices do afterward |
-| [Currency](results/currency/) | The ruble around rate decisions, tax dates, and Minfin announcements |
+| [Currency (research note, §5)](paper/moex-anomalies.pdf#page=5) | The ruble around rate decisions, tax dates, and Minfin announcements |
 
 ## Structure
 
