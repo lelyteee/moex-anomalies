@@ -28,7 +28,6 @@ The controls, bootstrap, and other checks are described in [METHODS.md](METHODS.
 | [Before and around the decision](results/pre_decision/) | Pre-release movements, stocks and government bonds, and the press conference |
 | [Sectors](results/sectors/) | How different groups of stocks move relative to IMOEX |
 | [Flash spikes](results/flash/) | One-minute jumps and what prices do afterward |
-| [Currency (research note, §5)](paper/moex-anomalies.pdf#page=5) | The ruble around rate decisions, tax dates, and Minfin announcements |
 
 ## Structure
 
@@ -41,7 +40,6 @@ scripts/decision.py           around the decision: daily data, extraordinary mee
 scripts/collect.py            raw 5-second candles for the last ~30 days (T-Invest doesn't keep more)
 scripts/record_live.py        live record of every trade (buy or sell) and the order book, for decision days
 scripts/flash.py              one-minute spikes: known cases, minute history, detector (pick steps at the top)
-scripts/currency.py           ruble: decision days, tax week, Minfin announcement (reads data/flash/history)
 data/instruments.csv          all instruments: ticker, name, kind, uid
 data/cb_kir_decisions.csv     decision dates, rate before / after
 data/imoex_daily.csv          IMOEX daily candles since 2021
@@ -50,7 +48,6 @@ results/key_rate/             reaction to the decision
 results/pre_decision/         week before, bonds, banks, press conference
 results/sectors/              which sectors react to the rate
 results/flash/                one-minute spikes
-results/currency/             ruble around scheduled events
 ```
 
 ## Run
