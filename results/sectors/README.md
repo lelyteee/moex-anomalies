@@ -4,6 +4,12 @@ Who reacts to the key rate the most. This is the "normal" reaction for each kind
 
 Raw: [`sectors.txt`](raw/sectors.txt), step `sectors` in `decision.py`. First hour after the release (10:29 → 11:29 UTC), since Jul 2023. Beta = how much the group moves when IMOEX moves 1% (slope, see [METHODS](../../METHODS.md)). Control = the same weekday a week earlier.
 
+## Summary
+
+- **Who moves most with the index?** Developers had the highest first-hour beta on decision days, 2.11 versus 1.26 a week earlier. Large banks also had a higher beta, 1.30 versus 0.90.
+- **Where is the difference small?** Oil and gas had nearly the same beta in both windows, 0.87 versus 0.85. The differences for mid-sized banks, retail and Aeroflot are uncertain.
+- **Does the sector spread isolate the rate effect?** Developers minus oil and gas was closely correlated with IMOEX itself. How much the spread adds on days driven by other news is still open.
+
 | Group | Beta on decision days | Beta on control days | Difference, 95% |
 |---|---|---|---|
 | Developers (Samolet, LSR, Etalon, Glorax) | **2.11** | 1.26 | +0.86 [+0.43; +1.37] |

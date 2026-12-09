@@ -4,6 +4,12 @@ The price jumps a few percent inside one minute and comes back in the same or th
 
 Raw: [`cases.txt`](raw/cases.txt), [`rvi.txt`](raw/rvi.txt), `scripts/flash.py`. Times UTC. "Went" = how far the minute went from the previous close (high or low), "closed" = where the minute closed.
 
+## Summary
+
+- **How often did the detector flag a reversal?** It found 89 spikes on 63 dates from 2023 onward, outside the session open and rate decision windows. A quick reversal was part of the detector rule.
+- **What happens when jumps are picked by size?** Of 171 jumps on 103 dates, 82 were back within one third of the original move after five minutes. Another 46 still held at least two thirds in the original direction.
+- **Was trading quiet before the spikes?** Median volume over the preceding ten minutes was 3.9× its usual level for that clock time. The volume tells us how much traded. Measuring how much liquidity was available would require order book data.
+
 ## Known cases
 
 | Date, minute | Instrument | Went | Closed | Volume vs normal minute | The rest |

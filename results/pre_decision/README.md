@@ -2,6 +2,13 @@
 
 What happens in the week before a Bank of Russia decision, what bonds tell about the reaction, how banks react, and what the press conference adds.
 
+## Summary
+
+- **Does the morning predict the reaction?** The index rose on 20 of 26 decision mornings, but the control-adjusted return was uncertain. The morning and the first hour after the release went the same way on 11 of 26 dates.
+- **What do bonds tell us?** The first-hour IMOEX–RGBI correlation was 0.90 on 27 late decisions and 0.70 without 20 December 2024. Both returns are measured after the release, so the bond move captures part of the joint response.
+- **Does the press conference matter?** In its first hour, the index moved 0.44% on average versus 0.19% in the same window a week earlier.
+- **Do options price in bigger moves beforehand?** RVI rose about 3% over the five sessions before late decisions and fell about 1% on decision day. The intervals for the differences versus other Fridays include zero.
+
 ## How to read
 
 - **IMOEX** — stock index. **RGBI** — government bond index. RGBI up = the decision was softer than the market expected, RGBI down = harder. This is our measure of **surprise**: no need to collect analyst forecasts.
