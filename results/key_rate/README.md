@@ -39,7 +39,7 @@ Raw data: [`results_2.txt`](raw/results_2.txt) (moves after 10:29), [`results_1.
 | Mar 2021 – Jun 2023 | 18 | 0.05% | 0.13% | 0.53% |
 | Jul 2023 – Oct 2026 | 27 | 0.73% | 0.83% | 1.59% |
 
-But I shouldn't compare with zero, ordinary days also move. Same minutes on the control day (same weekday a week earlier), decision day divided by control day. Raw: [`faster.txt`](raw/faster.txt), code: step `faster` in `decision.py`.
+But I shouldn't compare with zero, ordinary days also move. Same minutes on the control day (same weekday a week earlier), decision day divided by control day. Raw: [`faster.txt`](raw/faster.txt).
 
 | Period | Days | 1 min | 10 min | 1 hour | to the close |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ But I shouldn't compare with zero, ordinary days also move. Same minutes on the 
 
 So "15× bigger" is true only for the first minute. Over the hour the reaction grew about 2.5× (0.34% → 0.85%), to the close about 3× (0.51% → 1.57%). The 95% intervals (bootstrap by dates, see [METHODS](../../METHODS.md)) are in the raw file, since Jul 2023 none of them gets close to 1.
 
-Maybe the whole market just got more nervous? RVI says no. RVI is the "fear index" (like VIX in the US): from option prices, how big a move the market expects. The day before a decision it was 37.5 on average before Jul 2023 and 32.1 after, so the market got calmer. And in its own units the reaction still grew: the first hour after the release is 15% of an expected day's move before Jul 2023 and 41% after (control days 8% and 10%). Raw: [`rvi.txt`](../pre_decision/raw/rvi.txt), step `rvi`.
+Maybe the whole market just got more nervous? RVI says no. RVI is the "fear index" (like VIX in the US): from option prices, how big a move the market expects. The day before a decision it was 37.5 on average before Jul 2023 and 32.1 after, so the market got calmer. And in its own units the reaction still grew: the first hour after the release is 15% of an expected day's move before Jul 2023 and 41% after (control days 8% and 10%). Raw: [`rvi.txt`](../pre_decision/raw/rvi.txt).
 
 The new period starts with the emergency decision of 15 Aug 2023 (8.5% → 12%, after the ruble fell below 100 per dollar). See finding 8.
 
@@ -118,7 +118,7 @@ Futures that day ([`imoexf_seconds.txt`](raw/imoexf_seconds.txt)): trading jumps
 - Even 3 p.p. cuts in 2022 did not move the market. Bonds barely moved either: the cuts were expected.
 - 15 Aug 2023 is the first strong reaction in the whole data and the start of the new period.
 
-**9. What close hides: high and low.** Every minute has a high and a low, not only a close. Raw: [`highlow_check.txt`](raw/highlow_check.txt), step `highlow_check` in `decision.py`. Since Jul 2023, decision days vs the same weekday a week earlier.
+**9. What close hides: high and low.** Every minute has a high and a low, not only a close. Raw: [`highlow_check.txt`](raw/highlow_check.txt). Since Jul 2023, decision days vs the same weekday a week earlier.
 
 Inside the minute 10:30 the price swings a lot: high − low is 12–38× an ordinary day (IMOEX 0.87% vs 0.05%, Samolet 3.9% vs 0.1%).
 

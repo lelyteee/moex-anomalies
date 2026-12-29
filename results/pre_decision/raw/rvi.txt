@@ -1,0 +1,19 @@
+RVI daily close. 1: change in % of the RVI level. control = all other Fridays. 95% = bootstrap by dates
+
+before jul 2023: 18 decisions, 107 other Fridays
+window                       decision   other Fridays   difference  95%      RVI went down
+5 sessions before            -3.90%      +2.04%       -5.94  [-11.92; -0.23]   11/18
+the decision day             -0.40%      +0.00%       -0.40  [-4.63; +5.37]   12/18
+the day after                +3.37%      +2.40%       +0.97  [-3.95; +5.42]   7/18
+RVI the day before a decision: mean 37.5
+
+from jul 2023: 27 decisions, 144 other Fridays
+window                       decision   other Fridays   difference  95%      RVI went down
+5 sessions before            +2.98%      -0.01%       +3.00  [-1.73; +8.18]   10/27
+the decision day             -1.04%      -0.02%       -1.02  [-3.56; +1.62]   18/27
+the day after                +4.25%      +2.94%       +1.32  [-1.95; +5.04]   4/27
+RVI the day before a decision: mean 32.1
+
+2. first hour |IMOEX| in expected daily moves (RVI / sqrt(252) the day before). control = same weekday a week earlier
+before jul 2023: 17 pairs, decision 0.15, control 0.08, ratio 1.8
+from jul 2023: 26 pairs, decision 0.41, control 0.10, ratio 4.1

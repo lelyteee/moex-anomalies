@@ -34,14 +34,6 @@ The controls, bootstrap, and other checks are described in [METHODS.md](METHODS.
 ## Structure
 
 ```
-scripts/key_rate.py           index: download candles, compute reactions
-scripts/imoexf.py             IMOEXF futures: price, volume, 5-second candles
-scripts/decision.py           around the decision: daily data, extraordinary meetings, week before,
-                              bonds, drift, banks, small banks, press conference, minute candles,
-                              high / low at 10:30, currency, after the decision (pick steps at the top)
-scripts/collect.py            raw 5-second candles for the last ~30 days (T-Invest doesn't keep more)
-scripts/record_live.py        live record of every trade (buy or sell) and the order book, for decision days
-scripts/flash.py              one-minute spikes: known cases, minute history, detector (pick steps at the top)
 data/instruments.csv          all instruments: ticker, name, kind, uid
 data/cb_kir_decisions.csv     decision dates, rate before / after
 data/imoex_daily.csv          IMOEX daily candles since 2021
@@ -51,13 +43,3 @@ results/pre_decision/         week before, bonds, banks, press conference
 results/sectors/              which sectors react to the rate
 results/flash/                one-minute spikes
 ```
-
-## Run
-
-```bash
-pip install pandas python-dotenv t-tech-investments
-echo "T_INVEST_TOKEN=..." > .env   # read-only token
-python scripts/key_rate.py
-python scripts/decision.py   # steps at the top of the file
-```
-

@@ -2,7 +2,7 @@
 
 The price jumps a few percent inside one minute and comes back in the same or the next minute. On MOEX it happens every now and then and gets into the news. Is it random glitches, or is there a pattern: where, when, what comes before?
 
-Raw: [`cases.txt`](raw/cases.txt), [`rvi.txt`](raw/rvi.txt), `scripts/flash.py`. Times UTC. "Went" = how far the minute went from the previous close (high or low), "closed" = where the minute closed.
+Raw: [`cases.txt`](raw/cases.txt), [`rvi.txt`](raw/rvi.txt). Times UTC. "Went" = how far the minute went from the previous close (high or low), "closed" = where the minute closed.
 
 ## Summary
 
@@ -39,7 +39,7 @@ RVI by year (daily close): 2021 27.5, 2022 60.6, 2023 29.9, 2024 28.8, 2025 38.5
 
 ## Detector
 
-The news only shows the cases someone noticed. So I took every minute since Jan 2022 for the dollar and yuan (spot and perpetual futures) and IMOEXF, 3.4 million minutes, step `detect`, raw: [`detect.txt`](raw/detect.txt), list: [`spikes.csv`](raw/spikes.csv).
+The news only shows the cases someone noticed. So I took every minute since Jan 2022 for the dollar and yuan (spot and perpetual futures) and IMOEXF, 3.4 million minutes, raw: [`detect.txt`](raw/detect.txt), list: [`spikes.csv`](raw/spikes.csv).
 
 A spike = a minute that went at least 0.7% and at least 20× the typical minute of this instrument in this month, came back within a third of the jump by its close or the next minute's close, with volume at least 5× the median minute of the day. The first 5 minutes of every session and 10:25–11:00 on decision days are counted separately: the first is the normal mess at the open, the second is the rate news.
 
@@ -75,7 +75,7 @@ At +5 minutes, the price was back within a third for **42 of 110** moves of 0.7%
 
 Volume was at least 5× the daily median minute in **159 of 171** cases. The price was back within a third at +5 minutes in 80 of those 159 cases and in 2 of the 12 cases below 5×. There were few comparable moves in the lower-volume group, so this sample leaves the contribution of volume unclear. The volume comparison was prompted by [Agaev’s article on abnormal volume](https://habr.com/ru/articles/1112864/).
 
-Run `python scripts/flash.py jump_outcomes` on the local minute archive. Raw data: [jump_outcomes.csv](raw/jump_outcomes.csv).
+Raw data: [jump_outcomes.csv](raw/jump_outcomes.csv).
 
 ## Was the market thin right before?
 

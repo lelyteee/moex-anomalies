@@ -2,7 +2,7 @@
 
 Who reacts to the key rate the most. This is the "normal" reaction for each kind of stock: if one stock on a decision day goes far from what its sector usually does, that's where to look for something strange.
 
-Raw: [`sectors.txt`](raw/sectors.txt), step `sectors` in `decision.py`. First hour after the release (10:29 → 11:29 UTC), since Jul 2023. Beta = how much the group moves when IMOEX moves 1% (slope, see [METHODS](../../METHODS.md)). Control = the same weekday a week earlier.
+Raw: [`sectors.txt`](raw/sectors.txt). First hour after the release (10:29 → 11:29 UTC), since Jul 2023. Beta = how much the group moves when IMOEX moves 1% (slope, see [METHODS](../../METHODS.md)). Control = the same weekday a week earlier.
 
 ## Summary
 
