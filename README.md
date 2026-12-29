@@ -18,6 +18,8 @@ AI360, HSE University.
 - **Developers react more strongly than usual.** Their first-hour sensitivity to IMOEX was **2.11** on decision days and **1.26** on control days. The oil and gas group had nearly the same sensitivity on both. [Sector results](results/sectors/)
 - **Sharp jumps have several outcomes.** Of **171 moves** on **103 dates**, **82** were back within one third of the original jump after five minutes, while **46** still held at least two thirds in the original direction. Comparable jumps at lower volume were too scarce to isolate the contribution of volume. [Jump analysis](results/flash/)
 
+**18 December 2026.** I tested three predictions written before the meeting. The first minute accounted for 67.5% of the first-hour decline, and the late decline continued the next session. The ten-minute move (+0.127%) fell short of my 0.35% threshold. [Predictions and results](PREREG.md)
+
 The controls, bootstrap, and other checks are described in [METHODS.md](METHODS.md).
 
 ## Results by topic

@@ -16,4 +16,12 @@ I've looked at the same 27 meetings from every side, so some of what I found can
 
 | Meeting | 1. Big | 2. Fast | 3. Continuation | 4. Before |
 |---|---|---|---|---|
-| 18 Dec 2026 | | | | |
+| 18 Dec 2026 | Fail | Pass | Pass | No trade-side data |
+
+On 18 December I checked the three predictions against IMOEX:
+
+1. **Size.** After ten minutes the index was 0.127% above its pre-release level. The absolute move fell short of the 0.35% threshold.
+2. **Speed.** The index fell 0.361% in the first minute and 0.535% in the first hour. Both moves were down, and the first was 67.5% of the second, above the 50% threshold.
+3. **Continuation.** IMOEX fell 0.410% in the late window. Its close fell from 2176.04 on Friday to 2174.51 on Saturday, 19 December (-0.070%, T-Invest). The direction matched.
+
+I also planned to record buys minus sells in IMOEXF before the release. The available candles give total volume only, so the trade imbalance is unknown.
