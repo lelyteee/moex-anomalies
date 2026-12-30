@@ -1,28 +1,42 @@
 # Key rate decisions
 
-What happens to the Russian stock market in the minutes when the Bank of Russia announces the key rate.
+What happens to Russian stocks in the minutes when the Bank of Russia publishes the key rate.
 
-## How to read
+Times are UTC, the release is at **10:30 UTC = 13:30 Moscow**. A move is counted from the last price before 10:30. **IMOEX** is the stock index, **IMOEXF** is the futures on it (it has volume). **RGBI** is the government bond index, it goes up when the market expects lower rates. A **control day** is the same weekday a week earlier, same minutes.
 
-- **IMOEX** — Moscow Exchange index, the average of the largest Russian stocks. **IMOEXF** — a futures contract on it: same price, but it is actually traded, so it has volume.
-- **RGBI** — index of Russian government bonds. Bonds rise when the market expects lower rates. So after a decision: RGBI up = the decision was softer than expected, RGBI down = harder.
-- Times are UTC. The decision is published at **10:30 UTC = 13:30 Moscow**. "+1 min", "+60 min" — price change from the last price before 10:30.
-- **mean |x|** — average size of a move, ignoring its direction.
-- **corr** — correlation, from −1 to +1: how often two things move together. Near 0 = no link. With few data points random numbers also give a non-zero correlation; the **noise level** (about 2 ÷ √number of points, ±0.30 for 45 decisions) shows what luck alone can give.
-- **Surprise** — the difference between the decision and what the market expected.
+## The first minute became huge
 
-## Summary
+<img src="img/years.svg" width="800" alt="Size of the IMOEX move after the decision by year">
 
-- **Is there a jump?** Yes. Since mid-2023 the index moves 0.5–2% in the first minute after the decision. Usually the move then holds for at least an hour.
-- **Which way?** The decision alone does not tell: a rate hike can push the market up or down. What decides is the surprise. When bonds rise after the decision, stocks rise; when bonds fall, stocks fall (corr +0.86 over 44 decisions, see [pre_decision](../pre_decision/)).
-- **Since when?** Before mid-2023 the market barely reacted. Since then the first minute is about 15× bigger than before (0.05% → 0.73%), but the first hour only about 2.5×. Compared with an ordinary day, the first minute now moves about 19× more, the hour about 4×.
-- **Faster every year.** In 2021–2022 the first minute was a tiny part of the hourly move. In 2025–2026 it's about 90% of it. The market prices the decision almost instantly now.
-- **Why?** Not clear yet. I first split it on bonds: surprises about 4× bigger, stocks about 3× more sensitive. But RGBI is slow (it's built from weighted average prices) and partly follows stocks, so it can't split it like that.
-- **Anything suspicious?** On 4 days the market moved 0.4–1.2% in the minutes *before* the announcement. Checked on futures: these were real trades. Not explained yet.
+One dot is one meeting, blue line is the average of the year, grey line is the control days. Before July 2023 the market almost didn't notice the release: 0.05% in the first minute, a normal minute is 0.04%. After that it's 0.73% on average, about 15× more. The first hour grew less, from 0.34% to 0.87%, about 2.5×.
+
+Two dots near 2% are 20 Dec 2024 and 6 Jun 2025, they pull the average up.
+
+Maybe the whole market just got more nervous? RVI says no. RVI is the "fear index" (like VIX in the US): from option prices, how big a move the market expects. The day before a decision it was 37.5 on average before Jul 2023 and 32.1 after, so the market got calmer. In these units the first hour after the release still grew, from 15% to 41% of an expected day's move (control days 8% and 10%). Raw: [`rvi.txt`](../pre_decision/raw/rvi.txt).
+
+## Compared with an ordinary day
+
+Ordinary days also move, so I divide the average move on decision days by the average move on control days.
+
+<img src="img/horizons.svg" width="800" alt="Decision day divided by control day for six time windows">
+
+1× is an ordinary day, the vertical lines are 95% intervals (bootstrap by dates, see [METHODS](../../METHODS.md)). Since July 2023 the first minute is 18.7× bigger than normal, the hour is 4.1×, to the close 2.7×. The ratio goes down because on an ordinary day the price also moves more in an hour than in a minute. Before July 2023 there was a small effect in the first hour and nothing by the close. Raw: [`faster.txt`](raw/faster.txt).
+
+## And faster
+
+<img src="img/speed.svg" width="800" alt="How the price leaves the 10:29 level, and the first minute as a share of the first hour">
+
+On the left is the average distance from the 10:29 price. Now almost the whole move is done in one or two minutes, before 2023 the price was slowly moving for an hour. On the right I add up all the first minutes of a year and divide by all the first hours. It can be more than 100% if part of the first move is lost later.
+
+## 18 December 2026
+
+<img src="img/dec18.svg" width="800" alt="IMOEX and IMOEXF volume on 18 December 2026">
+
+The rate stayed at 14%, but the Bank said it would consider a hike at the next meetings. The index fell 0.36% in the first minute, was above zero after ten minutes and then went down until the evening. In the minute before the release there were 23,073 IMOEXF contracts, on 39 ordinary days the maximum for this minute is 10,255. The three rules I wrote before this meeting are in [PREREG](../../PREREG.md).
+
+## Details
 
 Raw data: [`results_2.txt`](raw/results_2.txt) (moves after 10:29), [`results_1.txt`](raw/results_1.txt) (first version, windows around 10:30), [`around_1030.txt`](raw/around_1030.txt) (every minute 10:25–10:35).
-
-## Findings
 
 **1. The decision itself does not set the direction.** Index in the first minute:
 
@@ -32,6 +46,8 @@ Raw data: [`results_2.txt`](raw/results_2.txt) (moves after 10:29), [`results_1.
 | Hold | 16 | 8 | 8 |
 | Cut | 14 | 7 | 7 |
 
+What decides is the surprise. When bonds rise after the decision stocks usually rise too, when bonds fall stocks fall (see [pre_decision](../pre_decision/)).
+
 **2. Two periods.** Average size of the index move:
 
 | Period | Days | first minute | first 5 min | to the end of the day |
@@ -39,22 +55,11 @@ Raw data: [`results_2.txt`](raw/results_2.txt) (moves after 10:29), [`results_1.
 | Mar 2021 – Jun 2023 | 18 | 0.05% | 0.13% | 0.53% |
 | Jul 2023 – Oct 2026 | 27 | 0.73% | 0.83% | 1.59% |
 
-But I shouldn't compare with zero, ordinary days also move. Same minutes on the control day (same weekday a week earlier), decision day divided by control day. Raw: [`faster.txt`](raw/faster.txt).
-
-| Period | Days | 1 min | 10 min | 1 hour | to the close |
-|---|---|---|---|---|---|
-| Mar 2021 – Jun 2023 | 18 | 1.4× | 2.3× | 1.9× | 1.0× |
-| Jul 2023 – Oct 2026 | 26 | 18.7× | 12.0× | 4.1× | 2.7× |
-
-So "15× bigger" is true only for the first minute. Over the hour the reaction grew about 2.5× (0.34% → 0.85%), to the close about 3× (0.51% → 1.57%). The 95% intervals (bootstrap by dates, see [METHODS](../../METHODS.md)) are in the raw file, since Jul 2023 none of them gets close to 1.
-
-Maybe the whole market just got more nervous? RVI says no. RVI is the "fear index" (like VIX in the US): from option prices, how big a move the market expects. The day before a decision it was 37.5 on average before Jul 2023 and 32.1 after, so the market got calmer. And in its own units the reaction still grew: the first hour after the release is 15% of an expected day's move before Jul 2023 and 41% after (control days 8% and 10%). Raw: [`rvi.txt`](../pre_decision/raw/rvi.txt).
-
 The new period starts with the emergency decision of 15 Aug 2023 (8.5% → 12%, after the ruble fell below 100 per dollar). See finding 8.
 
 **3. The move happens in the first minute and holds.** In all 18 regular meetings with a move of 0.5% or more in the first 5 minutes, the market was still on the same side an hour later. The only clear U-turn is 15 Aug 2023.
 
-And it gets faster every year. Share = (1 min move) / (1 hour move), median over the decisions of the year. Same sign = the first minute and the hour went the same way.
+The table is another way to look at the speed. Share = (1 min move) / (1 hour move), median over the decisions of the year, so one big meeting can't change it much. That's why the numbers are not the same as on the chart. Same sign = the first minute and the hour went the same way.
 
 | Year | Days | Share | Same sign |
 |---|---|---|---|

@@ -1,21 +1,32 @@
 # Before and around the decision
 
-What happens in the week before a Bank of Russia decision, what bonds tell about the reaction, how banks react, and what the press conference adds.
+If someone knew the decision before 10:30, I would expect more trading and a price that already goes the right way. Here I check this, and also bonds, banks and the press conference.
 
-## Summary
+Times are UTC: the decision is at **10:30 UTC = 13:30 Moscow**, the press conference at **12:00 UTC = 15:00 Moscow**. **RGBI** is the government bond index. RGBI up = the decision was softer than the market expected, down = harder, so I use it as a measure of **surprise**. **corr** is from −1 to +1, the **noise level** (about ±0.30–0.39 here) is what random numbers would give.
 
-- **Does the morning predict the reaction?** The index rose on 20 of 26 decision mornings, but the control-adjusted return was uncertain. The morning and the first hour after the release went the same way on 11 of 26 dates.
-- **What do bonds tell us?** The first-hour IMOEX–RGBI correlation was 0.90 on 27 late decisions and 0.70 without 20 December 2024. Both returns are measured after the release, so the bond move captures part of the joint response.
-- **Does the press conference matter?** In its first hour, the index moved 0.44% on average versus 0.19% in the same window a week earlier.
-- **Do options price in bigger moves beforehand?** RVI rose about 3% over the five sessions before late decisions and fell about 1% on decision day. The intervals for the differences versus other Fridays include zero.
+## More trading before the release
 
-## How to read
+<img src="img/volume.svg" width="800" alt="Trading volume in the last half hour before the release">
 
-- **IMOEX** — stock index. **RGBI** — government bond index. RGBI up = the decision was softer than the market expected, RGBI down = harder. This is our measure of **surprise**: no need to collect analyst forecasts.
-- Times are UTC: decision at **10:30 UTC = 13:30 Moscow**, press conference at **12:00 UTC = 15:00 Moscow**.
-- **corr** — how often two things move together, from −1 to +1. The **noise level** (about ±0.30–0.39 here) is what random numbers would give.
-- **per 1% of IMOEX** — how much a stock moves when the index moves 1%. 1.4 = the stock swings 1.4 times stronger than the market.
-- "Not explained by RGBI" — the part of the stock move that the bond surprise does not explain.
+Median of SBER, VTBR, LKOH, GAZP, ROSN and IMOEXF, 1 is an average minute of 10:00–10:24 on the same day. Volume starts to grow about five minutes before the release, and the last minute is about 4× normal. On control days nothing happens.
+
+On the right is the average of the last five minutes, one line is one meeting. It's 2.10 on decision days and 0.92 a week earlier, difference 1.19 [0.57; 1.90], and it went up on 21 of 27 meetings. Before July 2023 there was nothing like this (1.02 and 1.16).
+
+## But no direction
+
+<img src="img/direction.svg" width="800" alt="IMOEX before and after the decision">
+
+Horizontal is the move before the release, vertical is the move after. If the market knew the answer, the dots would be in the blue corners. The morning and the first hour went the same way on 11 of 26 days, the last five minutes and the first minute on 11 of 27. A coin is not worse.
+
+So people trade more, but I can't see that they know something. They can just close risky positions or get ready for the release.
+
+## Stocks and bonds
+
+<img src="img/bonds.svg" width="800" alt="First hour: government bonds and IMOEX">
+
+First hour after the release, one dot is one meeting. Stocks and bonds went the same way on 23 of 27. The correlation is 0.90, but a lot of it is one dot in the corner: on 20 Dec 2024 many expected a hike and the rate stayed at 21%. Without it I get 0.70.
+
+## Details
 
 | File | What |
 |---|---|
@@ -25,8 +36,6 @@ What happens in the week before a Bank of Russia decision, what bonds tell about
 | [`banks.txt`](raw/banks.txt) | Sberbank, VTB, T-Technologies, Bank Saint Petersburg, Lukoil (for comparison) |
 | [`small_banks.txt`](raw/small_banks.txt) | small and rarely traded banks |
 | [`press.txt`](raw/press.txt) | the press conference vs the same time a week earlier |
-
-## Findings
 
 **1. The week before tells nothing.** Neither the index nor bonds in the week before predict the reaction (all correlations inside the noise). The week before looks like any other week; a few big weeks were geopolitics.
 

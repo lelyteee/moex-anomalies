@@ -1,16 +1,16 @@
 # One-minute spikes
 
-The price jumps a few percent inside one minute and comes back in the same or the next minute. On MOEX it happens every now and then and gets into the news. Is it random glitches, or is there a pattern: where, when, what comes before?
+Sometimes a price jumps a few percent inside one minute and comes back in the same or the next minute. It gets into the news as a glitch. I wanted to see how often it happens, when, and what is before and after.
 
-Raw: [`cases.txt`](raw/cases.txt), [`rvi.txt`](raw/rvi.txt). Times UTC. "Went" = how far the minute went from the previous close (high or low), "closed" = where the minute closed.
+<img src="img/examples.svg" width="800" alt="Three real jumps, one-minute candles">
 
-## Summary
+Times are UTC. A thin line is the high and low of the minute, a thick one is the open and close. The first two came back. On 28 Apr 2026 the dollar futures went from 74.82 to 68.64 and closed the same minute at 74.65. On 16 Jan 2024 the dollar went from 87.94 to 92.87.
 
-- **How often did the detector flag a reversal?** It found 89 spikes on 63 dates from 2023 onward, outside the session open and rate decision windows. A quick reversal was part of the detector rule.
-- **What happens when jumps are picked by size?** Of 171 jumps on 103 dates, 82 were back within one third of the original move after five minutes. Another 46 still held at least two thirds in the original direction.
-- **Was trading quiet before the spikes?** Median volume over the preceding ten minutes was 3.9× its usual level for that clock time. The volume tells us how much traded. Measuring how much liquidity was available would require order book data.
+The third one stayed. On 28 Apr 2025 at the same time there was [news about a truce](https://www.bfm.ru/news/572425), and the market just moved to a new price.
 
 ## Known cases
+
+Raw: [`cases.txt`](raw/cases.txt), [`rvi.txt`](raw/rvi.txt). "Went" = how far the minute went from the previous close (high or low), "closed" = where the minute closed.
 
 | Date, minute | Instrument | Went | Closed | Volume vs normal minute | The rest |
 |---|---|---|---|---|---|
@@ -60,26 +60,25 @@ Biggest since 2023 that I didn't see in the news:
 
 When: 30 in the morning (06:00–07:59 UTC, the first hours of trading), 25 in the evening session (16:00+), 33 in the rest of the day. The morning and the evening are short and thin, so they get more spikes per hour than the middle of the day.
 
-## What happens after a sharp move?
+## What happens after a jump
 
-I used the same five instruments and the price thresholds from the detector above. A move had to reach 0.7% and 20× the typical minute move for that instrument and month. I kept minutes with trades and left the subsequent price and the relative volume out of the selection. I skipped the first five minutes of each session and the rate decision window. I kept the first move per instrument, then skipped the next ten minutes. I required observed closes at +1, +5 and +10 minutes on the same day. That left **171 moves on 103 dates** in the 2023–Nov 2026 archive.
+In the detector a spike must come back, so I can't use it to count how often jumps come back. Here I took all jumps: the same five instruments, at least 0.7% and at least 20× the typical minute, but without looking at what was next and at the volume. The open and the rate decisions are skipped, and after a jump I skip ten minutes of the same instrument. I got **171 jumps on 103 days** (2023 – Nov 2026).
 
-| Where the price was relative to its pre-jump close | +1 min | +5 min | +10 min |
-|---|---:|---:|---:|
-| Back within a third of the original jump | 61 | **82** | 75 |
-| Still at least two thirds of the jump in the same direction | 63 | **46** | 47 |
-| Still between one and two thirds of the jump in the same direction | 43 | 34 | 37 |
-| More than a third of the jump in the opposite direction | 4 | 9 | 12 |
+<img src="img/jumps.svg" width="800" alt="What happened after 171 jumps">
 
-At +5 minutes, the price was back within a third for **42 of 110** moves of 0.7% to under 1%, **29 of 49** moves of 1% to under 2%, and **11 of 12** moves of 2% or more. The 12 biggest moves came from 11 dates.
+"Came back" = a third of the jump or less is left. "Stayed" = two thirds or more. "Went the other way" = the price passed the starting point by more than a third of the jump.
 
-Volume was at least 5× the daily median minute in **159 of 171** cases. The price was back within a third at +5 minutes in 80 of those 159 cases and in 2 of the 12 cases below 5×. There were few comparable moves in the lower-volume group, so this sample leaves the contribution of volume unclear. The volume comparison was prompted by [Agaev’s article on abnormal volume](https://habr.com/ru/articles/1112864/).
+After five minutes 82 came back and 46 stayed. Bigger jumps come back more often, 11 of 12 for 2% and more. But there are only 12 of them (on 11 days), so the real share can be anywhere from 65% to 99%.
+
+The size of a jump is counted to the farthest price. Sometimes the price is already back when the minute ends, so part of the return is inside the jump itself.
+
+I also wanted to compare jumps with high and low volume after [Agaev's article](https://habr.com/ru/articles/1112864/). It doesn't work here: in 159 of 171 jumps the volume is at least 5× the median minute of the day. Only 12 are left for the other group, too few.
 
 Raw data: [jump_outcomes.csv](raw/jump_outcomes.csv).
 
 ## Was the market thin right before?
 
-I have no order book history, only candles. So: volume in the 10 minutes before each spike vs the same clock time on other days of that month, and minutes without any trade. Step `before`, raw: [`before.txt`](raw/before.txt).
+I have no order book history, only candles. So: volume in the 10 minutes before each spike vs the same clock time on other days of that month, and minutes without any trade. Raw: [`before.txt`](raw/before.txt).
 
 I expected an empty market before the spike. It's the opposite:
 
@@ -93,13 +92,13 @@ So spikes don't come out of a dead market. They come when the market is already 
 
 ## How much it costs, and who wins
 
-Money that traded in the spike minute (volume × 1000 × price, a lot is 1000 units of currency). Step `cost`, raw: [`cost.txt`](raw/cost.txt), [`cost.csv`](raw/cost.csv).
+Money that traded in the spike minute (volume × 1000 × price, a lot is 1000 units of currency). Raw: [`cost.txt`](raw/cost.txt), [`cost.csv`](raw/cost.csv).
 
 - Median spike minute: **0.5 bn rubles**. Dollar futures −8.3% on 28 Apr 2026: 1.1 bn. The biggest, dollar spot +5.6% on 16 Jan 2024: 13 bn.
 - That's the whole minute, not one player, others trade in it too. So in a thin minute moving the dollar by a few % takes less than a billion rubles. For a big bank or a fund that's not much. The anomaly is really holes in liquidity.
 - 10 minutes later the price is about where it was before (median 0.19%). The spike tells nothing about where the price goes.
 
-Minute candles show how much traded. To measure how much was available at quoted prices just before a spike, I would need an order book recording from that moment. [Agaev’s opening auction example](https://habr.com/ru/articles/1112864/) illustrates the difference.
+Candles show how much was traded, but not how much was in the order book before the spike.
 
 Who wins and who loses: whoever hit the book with a market order sold at 68.6 instead of 74.8 (28 Apr 2026), about 6 mln rubles lost per 1 mln dollars filled like that. Whoever had limit orders deep in the book bought cheap and could sell back a minute later. Three stories fit this:
 

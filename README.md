@@ -1,26 +1,29 @@
 # moex-anomalies
 
-Research on market reactions and price anomalies on the Moscow Exchange.
+Price anomalies on the Moscow Exchange and how the market reacts to Bank of Russia rate decisions.
 AI360, HSE University.
 
 **Research note (English):** [PDF](paper/moex-anomalies.pdf)
 
-## What I did
+I compare the minutes around each rate decision with the same minutes a week earlier. Then I look for sharp one-minute jumps on ordinary days. The data is minute and five-second candles from T-Invest.
 
-- Built a calendar of Bank of Russia rate decisions and collected minute and five-second market data from T-Invest.
-- Measured how stocks, government bonds, and currencies moved around rate releases. Compared the same time windows on announcement days and ordinary Fridays, and checked how much individual meetings affected the results.
-- Built a detector for short price spikes in five spot and futures instruments. Then ran a separate analysis where a jump could qualify regardless of whether it later reversed.
+## Rate decisions
 
-## Main findings
+<img src="results/key_rate/img/speed.svg" width="800" alt="How fast IMOEX reacts to the decision">
 
-- **Rate decisions move the market much more in the first minute than they used to.** The average absolute first-minute move in IMOEX rose from **0.05% to 0.73%** when comparing the periods before and after July 2023. The first-hour move grew about **2.5×**. [Key rate results](results/key_rate/)
-- **Trading picks up before the release.** Across the windows I tested, pre-release moves gave little evidence that the market was consistently moving in the direction it would take after the announcement. [Before the decision](results/pre_decision/)
-- **Developers react more strongly than usual.** Their first-hour sensitivity to IMOEX was **2.11** on decision days and **1.26** on control days. The oil and gas group had nearly the same sensitivity on both. [Sector results](results/sectors/)
-- **Sharp jumps have several outcomes.** Of **171 moves** on **103 dates**, **82** were back within one third of the original jump after five minutes, while **46** still held at least two thirds in the original direction. Comparable jumps at lower volume were too scarce to isolate the contribution of volume. [Jump analysis](results/flash/)
+- Since July 2023 IMOEX moves **0.73%** in the first minute after the release, before that it was **0.05%**. The first hour grew about 2.5×. [Key rate](results/key_rate/)
+- Before the release people trade about 2× more than usual, but the price doesn't show where the market will go. [Before the decision](results/pre_decision/)
+- Developers and big banks react more than on an ordinary day. For developers it's **2.11%** per 1% of IMOEX against **1.26%**. [Sectors](results/sectors/)
 
-**18 December 2026.** I tested three predictions written before the meeting. The first minute accounted for 67.5% of the first-hour decline, and the late decline continued the next session. The ten-minute move (+0.127%) fell short of my 0.35% threshold. [Predictions and results](PREREG.md)
+Before the meeting of 18 December 2026 I wrote down three predictions, two of them worked. [Predictions and results](PREREG.md)
 
-The controls, bootstrap, and other checks are described in [METHODS.md](METHODS.md).
+## Jumps
+
+<img src="results/flash/img/examples.svg" width="800" alt="Three real jumps, one-minute candles">
+
+I found **171 jumps on 103 days**. After five minutes 82 of them came back and 46 stayed. From the 12 biggest 11 came back. Candles can't show if it was a mistake, a thin market or someone did it on purpose. [Jumps](results/flash/)
+
+How I count intervals, betas and control days is in [METHODS.md](METHODS.md).
 
 ## Results by topic
 
