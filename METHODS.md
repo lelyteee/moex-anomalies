@@ -1,6 +1,8 @@
 # Methods
 
-Here I explain the stats that my conclusions actually depend on. Basic things (mean, correlation, noise level ±2/√n) are in "How to read" in [key_rate](results/key_rate/). This file is about the less obvious stuff, mostly about how not to fool myself with 27 data points.
+[Русская версия](METHODS.ru.md)
+
+Here I explain the stats that my conclusions actually depend on. Basic things (mean, correlation, noise level ±2/√n) are explained where I use them. This file is about the less obvious stuff, mostly about how not to fool myself with 27 data points.
 
 ## 1. Compare with an ordinary day, not with zero
 
@@ -14,9 +16,9 @@ Control day = the same weekday one week earlier, or all ordinary Fridays (all de
 
 Example, IMOEX since Jul 2023: first minute 0.733% vs 0.038% on control days, so 19×. First hour 0.869% vs 0.204%, only 4×. So the big numbers are about the first minute only.
 
-Same with "the reaction grew 15× after 2023": that's first minute only (0.05% → 0.73%). Over the hour it's 2.7× (0.32% → 0.87%).
+Same with "the reaction grew 15× after 2023": that's first minute only (0.05% → 0.73%). Over the hour it's 2.5× (0.34% → 0.87%).
 
-And with currency: in raw % the dollar moves about 6× less than stocks in the first minute. But the dollar is also calmer on normal days. In its own units the dollar is 5× its normal, stocks are 20×.
+And with currency: in raw % the dollar moves about 6× less than stocks in the first minute. But the dollar is also calmer on normal days. In its own units the dollar is 5× its normal, stocks are about 19×.
 
 ## 2. Bootstrap by dates
 
@@ -45,13 +47,13 @@ Fair way: do exactly the same with random data, including choosing the best wind
 3. repeat 20 000 times
 4. p = share of random sets where the best was as good as mine or better
 
-Since Jul 2023: p = 0.12% (about 24 out of 20 000). Before Jul 2023: 21%, so nothing there.
+Since Jul 2023: p = 0.12% (about 24 out of 20 000). Before Jul 2023: 21%, so nothing there. But this compares with *all* Fridays, and that's not enough, see the next point.
 
 ## 5. Matched control
 
-Obvious objection: maybe any big day continues the next days, and the CB has nothing to do with it. So for every decision I take ordinary days from the same period where the daily move was about the same size (within ±25%), and compare.
+Obvious objection: maybe any big day continues the next days, and the CB has nothing to do with it. So for every decision I take ordinary days from the same period where the daily move was about the same size, and compare.
 
-3 days after: decisions +1.03%, ordinary days of the same size +0.11%, difference +0.91%, interval [+0.08; +1.79]. Weaker than without the control, but still above zero.
+After 3 days the difference is +0.91%, interval [+0.08; +1.79]. Then I made the control stricter: a similar move *and* a similar trend before that day. The difference stayed almost the same, +0.93, but the interval became [−0.29; +2.29]. Zero is inside, so I can't say the market continues because of the decision.
 
 ## 6. Beta vs correlation
 
@@ -63,7 +65,7 @@ beta = cov(stock, index) / var(index)
 
 Two stocks can both have corr 0.9 with the index, but one moves 2% when the index moves 1%, and the other 0.5%. Same corr, very different beta.
 
-Example: first hour after a decision, developers (Samolet, LSR) have beta 2.1 to IMOEX, oil and gas 0.88. So a rate decision hits developers about twice as hard as the market. Makes sense, their sales live on mortgage rates.
+Example: first hour after a decision, developers (Samolet, LSR, Etalon, Glorax) have beta 2.1 to IMOEX, oil and gas 0.87. So a rate decision hits developers about twice as hard as the market. Makes sense, their sales live on mortgage rates.
 
 ## 7. Placebo is not zero
 

@@ -1,5 +1,7 @@
 # Sectors
 
+[Русская версия](README.ru.md)
+
 Who reacts to the key rate the most. If I know the normal reaction of a sector, I can see when one stock does something strange.
 
 <img src="img/sectors.svg" width="800" alt="Beta of six groups on decision days and control days">

@@ -1,5 +1,7 @@
 # Pre-registration
 
+[Русская версия](PREREG.ru.md)
+
 I've looked at the same 27 meetings from every side, so some of what I found can be fitted to noise. The honest check is new meetings, with rules fixed before them. No changing the rules after this commit.
 
 ## What I expect

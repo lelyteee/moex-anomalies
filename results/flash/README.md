@@ -1,5 +1,7 @@
 # One-minute spikes
 
+[Русская версия](README.ru.md)
+
 Sometimes a price jumps a few percent inside one minute and comes back in the same or the next minute. It gets into the news as a glitch. I wanted to see how often it happens, when, and what is before and after.
 
 <img src="img/examples.svg" width="800" alt="Three real jumps, one-minute candles">
@@ -23,7 +25,7 @@ Raw: [`cases.txt`](raw/cases.txt), [`rvi.txt`](raw/rvi.txt). "Went" = how far th
 | 24 Oct 2025, 10:29 | IMOEXF | +0.62% | +0.04% | 50× | the whole stock market, 1 minute before the rate decision |
 | 25 Aug 2023 | dollar "today" | | | | not in T-Invest; dollar "tomorrow" didn't spike, only volume 109× at 14:30 |
 
-What they have in common: one minute, volume 50–150× normal, and the price is mostly back by the end of the same minute.
+What they have in common: one minute, volume usually tens of times normal, and the price is mostly back by the end of the same minute.
 
 Two kinds:
 - **One instrument.** 9 Feb 2024, 9 Jun 2025, 16 Sep 2025: only one thing jumps, its neighbours barely move. Looks like one big market order into a thin order book. Two of them are quarterly futures, one 2 days before expiry, when most traders already moved to the next contract.
@@ -45,7 +47,7 @@ A spike = a minute that went at least 0.7% and at least 20× the typical minute 
 
 It finds the known ones (21 Jul 2022, 16 Jan 2024, 9 Feb 2024, the index futures on 16 Sep 2025). It doesn't see 9 Jun 2025 and 25 Aug 2023 because those were in instruments I don't have (quarterly futures, dollar "today").
 
-2022 is a different market (war, capital controls, the yuan was barely traded): 337 spikes, mostly in the yuan. Since 2023: **89 spikes on 63 days**, about one a month, 13 of them 2% or more. 50 of the 89 are alone, no other instrument jumped. 60 came back already by the close of the same minute.
+2022 is a different market (war, capital controls, the yuan was barely traded): 337 spikes, mostly in the yuan. Since 2023: **89 spikes on 63 days**, 13 of them 2% or more. 50 of the 89 are alone, no other instrument jumped. 60 came back already by the close of the same minute.
 
 Biggest since 2023 that I didn't see in the news:
 
@@ -108,4 +110,4 @@ Who wins and who loses: whoever hit the book with a market order sold at 68.6 in
 
 Candles can't tell these apart, but they can show the steps. Ladder = the minute before already went the same way, second wave = the next minute traded as much or more. **25 of 89** spikes have one of the two. The four biggest futures spikes all come in two minutes: 30 Jun 2023 +2.4%, then +7.2%; 28 Apr 2026 −8.3%, then the next minute traded twice as much; 21 Nov 2023 yuan +4.7%, then +2.5% with 4× the volume; 12 Aug 2024 −2.8%, then −1.9%. Those are the best stop hunt candidates. The big spot spikes (16 Jan 2024, 9 Feb 2024) are one minute, closer to one big order.
 
-Who did it and why can't be seen in public data, only the exchange and the Bank of Russia see who sent the orders. What I can say: the anomaly is regular (about once a month), it's cheap, and the way money moves in it is clear.
+Who did it and why can't be seen in public data, only the exchange and the Bank of Russia see who sent the orders. What I can say: the anomaly comes back again and again, it's cheap, and the way money moves in it is clear.

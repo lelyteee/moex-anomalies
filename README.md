@@ -1,5 +1,7 @@
 # moex-anomalies
 
+[Русская версия](README.ru.md)
+
 Price anomalies on the Moscow Exchange and how the market reacts to Bank of Russia rate decisions.
 AI360, HSE University.
 

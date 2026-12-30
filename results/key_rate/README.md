@@ -1,5 +1,7 @@
 # Key rate decisions
 
+[Русская версия](README.ru.md)
+
 What happens to Russian stocks in the minutes when the Bank of Russia publishes the key rate.
 
 Times are UTC, the release is at **10:30 UTC = 13:30 Moscow**. A move is counted from the last price before 10:30. **IMOEX** is the stock index, **IMOEXF** is the futures on it (it has volume). **RGBI** is the government bond index, it goes up when the market expects lower rates. A **control day** is the same weekday a week earlier, same minutes.

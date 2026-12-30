@@ -1,5 +1,7 @@
 # Before and around the decision
 
+[Русская версия](README.ru.md)
+
 If someone knew the decision before 10:30, I would expect more trading and a price that already goes the right way. Here I check this, and also bonds, banks and the press conference.
 
 Times are UTC: the decision is at **10:30 UTC = 13:30 Moscow**, the press conference at **12:00 UTC = 15:00 Moscow**. **RGBI** is the government bond index. RGBI up = the decision was softer than the market expected, down = harder, so I use it as a measure of **surprise**. **corr** is from −1 to +1, the **noise level** (about ±0.30–0.39 here) is what random numbers would give.
