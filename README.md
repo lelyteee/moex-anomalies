@@ -7,7 +7,7 @@ AI360, HSE University.
 
 **Research note (English):** [PDF](paper/moex-anomalies.pdf). This is an older version from 8 December 2026, the newest results are in this README.
 
-I compare the minutes around each rate decision with the same minutes a week earlier. Then I look for sharp one-minute jumps on ordinary days. The data is minute and five-second candles from T-Invest.
+I compare the minutes around each rate decision with the same minutes a week earlier. I also look for sharp one-minute jumps on ordinary days.
 
 ## Rate decisions
 
@@ -27,9 +27,9 @@ I found **171 jumps on 103 days**. After five minutes 82 of them came back and 4
 
 How I count intervals, betas and control days is in [METHODS.md](METHODS.md).
 
-## Results by topic
+## Topics
 
-| Topic | What I measured |
+| Topic | Description |
 | --- | --- |
 | [Key rate](results/key_rate/) | Size and speed of the IMOEX reaction to rate decisions |
 | [Before and around the decision](results/pre_decision/) | Pre-release movements, stocks and government bonds, and the press conference |

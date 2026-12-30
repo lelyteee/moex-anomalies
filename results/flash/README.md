@@ -12,7 +12,7 @@ The third one stayed. On 28 Apr 2025 at the same time there was [news about a tr
 
 ## Known cases
 
-Raw: [`cases.txt`](raw/cases.txt), [`rvi.txt`](raw/rvi.txt). "Went" = how far the minute went from the previous close (high or low), "closed" = where the minute closed.
+"Went" = how far the minute went from the previous close (high or low), "closed" = where the minute closed.
 
 | Date, minute | Instrument | Went | Closed | Volume vs normal minute | The rest |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ RVI by year (daily close): 2021 27.5, 2022 60.6, 2023 29.9, 2024 28.8, 2025 38.5
 
 ## Detector
 
-The news only shows the cases someone noticed. So I took every minute since Jan 2022 for the dollar and yuan (spot and perpetual futures) and IMOEXF, 3.4 million minutes, raw: [`detect.txt`](raw/detect.txt), list: [`spikes.csv`](raw/spikes.csv).
+The news only shows the cases someone noticed. So I took every minute since Jan 2022 for the dollar and yuan (spot and perpetual futures) and IMOEXF, 3.4 million minutes.
 
 A spike = a minute that went at least 0.7% and at least 20× the typical minute of this instrument in this month, came back within a third of the jump by its close or the next minute's close, with volume at least 5× the median minute of the day. The first 5 minutes of every session and 10:25–11:00 on decision days are counted separately: the first is the normal mess at the open, the second is the rate news.
 
@@ -76,11 +76,9 @@ The size of a jump is counted to the farthest price. Sometimes the price is alre
 
 I also wanted to compare jumps with high and low volume after [Agaev's article](https://habr.com/ru/articles/1112864/). It doesn't work here: in 159 of 171 jumps the volume is at least 5× the median minute of the day. Only 12 are left for the other group, too few.
 
-Raw data: [jump_outcomes.csv](raw/jump_outcomes.csv).
-
 ## Was the market thin right before?
 
-I have no order book history, only candles. So: volume in the 10 minutes before each spike vs the same clock time on other days of that month, and minutes without any trade. Raw: [`before.txt`](raw/before.txt).
+I have no order book history, only candles. So: volume in the 10 minutes before each spike vs the same clock time on other days of that month, and minutes without any trade.
 
 I expected an empty market before the spike. It's the opposite:
 
@@ -94,7 +92,7 @@ So spikes don't come out of a dead market. They come when the market is already 
 
 ## How much it costs, and who wins
 
-Money that traded in the spike minute (volume × 1000 × price, a lot is 1000 units of currency). Raw: [`cost.txt`](raw/cost.txt), [`cost.csv`](raw/cost.csv).
+Money that traded in the spike minute (volume × 1000 × price, a lot is 1000 units of currency).
 
 - Median spike minute: **0.5 bn rubles**. Dollar futures −8.3% on 28 Apr 2026: 1.1 bn. The biggest, dollar spot +5.6% on 16 Jan 2024: 13 bn.
 - That's the whole minute, not one player, others trade in it too. So in a thin minute moving the dollar by a few % takes less than a billion rubles. For a big bank or a fund that's not much. The anomaly is really holes in liquidity.
@@ -111,3 +109,16 @@ Who wins and who loses: whoever hit the book with a market order sold at 68.6 in
 Candles can't tell these apart, but they can show the steps. Ladder = the minute before already went the same way, second wave = the next minute traded as much or more. **25 of 89** spikes have one of the two. The four biggest futures spikes all come in two minutes: 30 Jun 2023 +2.4%, then +7.2%; 28 Apr 2026 −8.3%, then the next minute traded twice as much; 21 Nov 2023 yuan +4.7%, then +2.5% with 4× the volume; 12 Aug 2024 −2.8%, then −1.9%. Those are the best stop hunt candidates. The big spot spikes (16 Jan 2024, 9 Feb 2024) are one minute, closer to one big order.
 
 Who did it and why can't be seen in public data, only the exchange and the Bank of Russia see who sent the orders. What I can say: the anomaly comes back again and again, it's cheap, and the way money moves in it is clear.
+
+## Raw data
+
+| File | What |
+|---|---|
+| [`cases.txt`](raw/cases.txt) | known cases |
+| [`rvi.txt`](raw/rvi.txt) | RVI during the spikes |
+| [`detect.txt`](raw/detect.txt) | what the detector found |
+| [`spikes.csv`](raw/spikes.csv) | list of spikes |
+| [`jump_outcomes.csv`](raw/jump_outcomes.csv) | all 171 jumps and what was next |
+| [`before.txt`](raw/before.txt) | 10 minutes before a spike |
+| [`cost.txt`](raw/cost.txt) | how much money was traded |
+| [`cost.csv`](raw/cost.csv) | the same for each spike |

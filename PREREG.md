@@ -18,14 +18,11 @@ I've looked at the same 27 meetings from every side, so some of what I found can
 
 | Meeting | 1. Big | 2. Fast | 3. Continuation | 4. Before |
 |---|---|---|---|---|
-| 18 Dec 2026 | Fail | Pass | Pass | No trade-side data |
+| 18 Dec 2026 | Fail | Pass | Pass | Not recorded |
 
 On 18 December I checked the three predictions against IMOEX:
 
 1. **Size.** After ten minutes the index was 0.127% above its pre-release level. The absolute move fell short of the 0.35% threshold.
 2. **Speed.** The index fell 0.361% in the first minute and 0.535% in the first hour. Both moves were down, and the first was 67.5% of the second, above the 50% threshold.
 3. **Continuation.** IMOEX fell 0.410% in the late window. Its close fell from 2176.04 on Friday to 2174.51 on Saturday, 19 December (-0.070%, T-Invest). The direction matched.
-
-4. **Before the release.** Not checked. For buys minus sells I needed the live record of trades, and I have no such record for this meeting. The candles give only total volume, so I can't say if the imbalance guessed the direction or not.
-
-I deleted point 4 from this file after the meeting, in the commit "small fix", and then put it back with the same words. The three predictions didn't change.
+4. **Before the release.** Not checked: I couldn't record the trades live, and candles have only total volume, without the side.

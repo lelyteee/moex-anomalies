@@ -14,7 +14,7 @@ One dot is one meeting, blue line is the average of the year, grey line is the c
 
 Two dots near 2% are 20 Dec 2024 and 6 Jun 2025, they pull the average up.
 
-Maybe the whole market just got more nervous? RVI says no. RVI is the "fear index" (like VIX in the US): from option prices, how big a move the market expects. The day before a decision it was 37.5 on average before Jul 2023 and 32.1 after, so the market got calmer. In these units the first hour after the release still grew, from 15% to 41% of an expected day's move (control days 8% and 10%). Raw: [`rvi.txt`](../pre_decision/raw/rvi.txt).
+Maybe the whole market just got more nervous? RVI says no. RVI is the "fear index" (like VIX in the US): from option prices, how big a move the market expects. The day before a decision it was 37.5 on average before Jul 2023 and 32.1 after, so the market got calmer. In these units the first hour after the release still grew, from 15% to 41% of an expected day's move (control days 8% and 10%).
 
 ## Compared with an ordinary day
 
@@ -22,7 +22,7 @@ Ordinary days also move, so I divide the average move on decision days by the av
 
 <img src="img/horizons.svg" width="800" alt="Decision day divided by control day for six time windows">
 
-1× is an ordinary day, the vertical lines are 95% intervals (bootstrap by dates, see [METHODS](../../METHODS.md)). Since July 2023 the first minute is 18.7× bigger than normal, the hour is 4.1×, to the close 2.7×. The ratio goes down because on an ordinary day the price also moves more in an hour than in a minute. Before July 2023 there was a small effect in the first hour and nothing by the close. Raw: [`faster.txt`](raw/faster.txt).
+1× is an ordinary day, the vertical lines are 95% intervals: where the ratio most likely is, given that there are few meetings ([how I count](../../METHODS.md)). Since July 2023 the first minute is 18.7× bigger than normal, the hour is 4.1×, to the close 2.7×. The ratio goes down because on an ordinary day the price also moves more in an hour than in a minute. Before July 2023 there was a small effect in the first hour and nothing by the close.
 
 ## And faster
 
@@ -37,8 +37,6 @@ On the left is the average distance from the 10:29 price. Now almost the whole m
 The rate stayed at 14%, but the Bank said it would consider a hike at the next meetings. The index fell 0.36% in the first minute, was above zero after ten minutes and then went down until the evening. In the minute before the release there were 23,073 IMOEXF contracts, on 39 ordinary days the maximum for this minute is 10,255. The three rules I wrote before this meeting are in [PREREG](../../PREREG.md).
 
 ## Details
-
-Raw data: [`results_2.txt`](raw/results_2.txt) (moves after 10:29), [`results_1.txt`](raw/results_1.txt) (first version, windows around 10:30), [`around_1030.txt`](raw/around_1030.txt) (every minute 10:25–10:35).
 
 **1. The decision itself does not set the direction.** Index in the first minute:
 
@@ -89,19 +87,25 @@ In 2021 the first minute said nothing about the hour. In 2026 it's almost the wh
 
 Possible reasons: the release came out a few seconds early, wrong timestamps in the data, other news in that minute, or trading by someone who knew in advance.
 
-**6. The reaction starts within 5 seconds.** 5-second data is kept only for 30 days, so only 23 Oct 2026 could be checked.
+**6. The reaction starts within 5 seconds.** 5-second data is kept only for 30 days, so I have it for two meetings: 23 October and 18 December 2026. Percentages are from the last price before 10:30.
 
-| Time (UTC) | Index | Comment |
+| | 23 Oct 2026 | 18 Dec 2026 |
 |---|---|---|
-| 10:29:55 | 2433.84 | last price before |
-| 10:30:00–05 | low 2425.16 | −0.36% in the first 5 seconds |
-| 10:30:35 | 2418.26 | bottom, −0.64% |
+| last price before 10:30 | 2433.84 | 2203.80 |
+| low of the first 5 seconds | −0.36% | −0.23% |
+| low of the first minute | −0.65% (10:30:35) | −0.40% (10:30:50) |
+| close of the first minute | −0.48% | −0.36% |
+| IMOEXF contracts in the minute before | 16,127 | 23,073 |
+| contracts in the first 5 seconds | 50,449 | 16,980 |
+| contracts in the first minute | 127,959 | 80,803 |
 
-The release came out exactly at 10:30:00, the timestamps are correct. The minute before was calm: one +0.13% jump at 10:29:25 that came back in 10 seconds.
+Both times the price moved in the very first 5 seconds, so the release came out exactly at 10:30:00 and the timestamps are correct. The bottom was not at once but in the second half of the minute.
 
-Futures that day ([`imoexf_seconds.txt`](raw/imoexf_seconds.txt)): trading jumps at exactly 10:29:00, from about 50 to 1,000 contracts per 5 seconds, and stays high for the whole minute. Price did not move overall (−0.04%). The announcement itself brought 50,449 contracts in the first 5 seconds. So heavy trading in the minute before is normal: people take positions both ways. What matters is a price move before the announcement, not volume.
+In the minute before the decision people trade the futures much more than usual, but the price almost stands still. So volume before the announcement means nothing by itself, what matters is a price move.
 
-**7. Futures confirm the moves before the announcement.** Raw: [`imoexf.txt`](raw/imoexf.txt). Volume = how many times above the normal level of 10:15–10:24 the same day.
+On both days there is a burst exactly at 10:29:25: about 5,000 contracts in 5 seconds, and the price jumps a little. On 39 ordinary days it was never more than 600 in the same 5 seconds. I don't know what it is, and it's only two days.
+
+**7. Futures confirm the moves before the announcement.** Volume = how many times above the normal level of 10:15–10:24 the same day.
 
 | Date | Decision | Move before | Volume | Move after | Same direction? |
 |---|---|---|---|---|---|
@@ -111,7 +115,7 @@ Futures that day ([`imoexf_seconds.txt`](raw/imoexf_seconds.txt)): trading jumps
 | 11 Sep 2026 | 14 → 14 | 10:29, +0.94% | 36.9× | −0.69% | no |
 
 - On the other 20 days with futures data the index moved less than 0.2% in any minute before the announcement.
-- Moves in the wrong direction look like bets on the expected decision that failed, not leaks. Moves in the right direction are worth checking against news.
+- Two times the move before matched the move after, two times it didn't. I don't know the reason.
 - Futures volume grew from about 10 to 600–3,500 contracts per minute between Dec 2023 and 2025–2026: the instrument became popular. Volume comparisons before mid-2024 are not reliable.
 
 **8. Emergency (unscheduled) decisions.** 28 Feb 2022 (9.5 → 20) is skipped: the stock market was closed.
@@ -125,7 +129,7 @@ Futures that day ([`imoexf_seconds.txt`](raw/imoexf_seconds.txt)): trading jumps
 - Even 3 p.p. cuts in 2022 did not move the market. Bonds barely moved either: the cuts were expected.
 - 15 Aug 2023 is the first strong reaction in the whole data and the start of the new period.
 
-**9. What close hides: high and low.** Every minute has a high and a low, not only a close. Raw: [`highlow_check.txt`](raw/highlow_check.txt). Since Jul 2023, decision days vs the same weekday a week earlier.
+**9. What close hides: high and low.** Every minute has a high and a low, not only a close. Since Jul 2023, decision days vs the same weekday a week earlier.
 
 Inside the minute 10:30 the price swings a lot: high − low is 12–38× an ordinary day (IMOEX 0.87% vs 0.05%, Samolet 3.9% vs 0.1%).
 
@@ -148,11 +152,10 @@ The whole market jumped up and came back within one minute right before the rele
 
 Opinions from conversations, not proven:
 
-- **Economist 1.** After 2022 companies lost foreign money and depend on Russian loans and the state. The key rate became the main lever, so the market reacts to it more.
-- **Economist 1.** Prices already include the expected decision. If the rate does not change, loans do not change either, so a big move on such a day can only come from expectations.
-- **Economist 1.** The moves at 10:29 may partly be expectations playing out just before the announcement.
-- **Economist 2.** The moves at 10:29 may be an ordinary market action or a change in market structure, not an anomaly. Compare with the S&P 500 around US Federal Reserve decisions.
-- **Another view.** After 2022 foreign companies sold their Russian businesses to local owners, often with loans. Money got stuck inside the country. About a year into the war the market accepted that this is long-term, and the mood changed.
+- **Economist.** After February 2022 companies lost foreign money and depend on Russian loans and the state. The key rate became the main lever, so the market reacts to it more.
+- **Economist.** Prices already include the expected decision. If the rate does not change, loans do not change either, so a big move on such a day can only come from expectations.
+- **Economist.** The moves at 10:29 may partly be expectations playing out just before the announcement.
+- **Another view.** After February 2022 foreign companies sold their Russian businesses to local owners, often with loans. Money got stuck inside the country. About a year into the war the market accepted that this is long-term, and the mood changed.
 
 What the data says:
 
@@ -166,6 +169,15 @@ A higher rate goes with bigger reactions, but the rate was below 10% only before
 
 Still open: the first explanation says *why* the market reacts, but not *why exactly from 2023*. And expectations build up over days, so a 1% move in the minute before the announcement still needs a reason.
 
-## Similar research
+## Raw data
 
-Bernile, Hu, Tang (2016) found informed trading in S&P 500 futures in the minutes before US Federal Reserve announcements, the closest analogue to the moves before 10:30 here. Lucca and Moench (2015): US stocks rise in the day before Fed decisions, here it's not the case ([pre_decision](../pre_decision/), finding 13).
+| File | What |
+|---|---|
+| [`results_2.txt`](raw/results_2.txt) | moves after 10:29 |
+| [`results_1.txt`](raw/results_1.txt) | first version, windows around 10:30 |
+| [`around_1030.txt`](raw/around_1030.txt) | every minute 10:25–10:35 |
+| [`faster.txt`](raw/faster.txt) | comparison with control days, speed by year |
+| [`rvi.txt`](../pre_decision/raw/rvi.txt) | RVI around decisions |
+| [`imoexf.txt`](raw/imoexf.txt) | futures before and after the announcement |
+| [`imoexf_seconds.txt`](raw/imoexf_seconds.txt) | futures by 5 seconds, 23 Oct 2026 |
+| [`highlow_check.txt`](raw/highlow_check.txt) | high and low of the minutes |

@@ -4,6 +4,26 @@
 
 Here I explain the stats that my conclusions actually depend on. Basic things (mean, correlation, noise level ±2/√n) are explained where I use them. This file is about the less obvious stuff, mostly about how not to fool myself with 27 data points.
 
+## Quick reference
+
+What the words and numbers in all the files mean. Details are below.
+
+| What | How it's counted | How to read it |
+|---|---|---|
+| **Move, %** | 100 × (price after / price before − 1) | 2203.80 → 2195.85 is −0.36% |
+| **\|move\|** | the same without the sign | size, not direction |
+| **Median** | the middle number of a sorted list | one huge day almost doesn't change it |
+| **5×** | mean \|move\| on decision days / on control days | 5 times more than usual |
+| **[0.57; 1.90]** | 95% interval, bootstrap (point 2) | if the interval of a difference has zero inside, maybe there is no difference |
+| **Bootstrap** | pick dates at random from my list many times and count the result again each time | shows how much the result depends on which dates I got |
+| **Correlation** | cov(x, y) / (σx × σy) | from −1 to +1, near 0 I see no link |
+| **σ** | square root of the mean squared distance from the mean | the usual spread |
+| **Noise level** | 2 / √n, n is the number of days | ±0.38 for 27 days, anything smaller can be luck |
+| **Beta** | cov(stock, index) / var(index), where var = σ² (point 6) | how many % a stock moves per 1% of the index |
+| **Line on a chart** | drawn as close as possible to all the dots, its slope is beta | slope 2.2: +1% horizontally, +2.2% vertically on average |
+| **t** | mean / (σ / √n) | above 2 or below −2: doesn't look like luck |
+| **p** | share of random sets with the same or a bigger result | 0.01 is 1 time in 100 |
+
 ## 1. Compare with an ordinary day, not with zero
 
 A 0.7% move means nothing by itself. Some years the market is just more nervous, some minutes are always busy (open, close, start of the hour). So I compare a decision day with the same minutes of ordinary days:
