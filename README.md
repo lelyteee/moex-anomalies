@@ -5,7 +5,7 @@
 Price anomalies on the Moscow Exchange and how the market reacts to Bank of Russia rate decisions.
 AI360, HSE University.
 
-**Research note (English):** [PDF](paper/moex-anomalies.pdf)
+**Research note (English):** [PDF](paper/moex-anomalies.pdf). This is an older version from 8 December 2026, the newest results are in this README.
 
 I compare the minutes around each rate decision with the same minutes a week earlier. Then I look for sharp one-minute jumps on ordinary days. The data is minute and five-second candles from T-Invest.
 
