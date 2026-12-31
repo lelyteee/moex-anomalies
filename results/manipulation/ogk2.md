@@ -34,29 +34,31 @@ The rule is the same for all three. OGK-2 has about twice as many such days, and
 
 I removed dividend days only for OGK-2, so if anything this comparison helps the neighbours.
 
-| Day | Pushes up | Down | Biggest | OGK-2 that day | IMOEX that day |
-|---|---|---|---|---|---|
-| 16 Jan | 3 | 0 | 3.30% | +10.8% | +2.4% |
-| 17 Jan | 1 | 1 | 1.75% | −0.4% | +1.1% |
-| 20 Jan | 1 | 1 | 2.98% | −0.6% | −0.5% |
-| 14 Feb | 3 | 0 | 8.39% | +0.7% | −0.6% |
-| 27 Feb | 1 | 1 | 2.01% | −4.3% | −1.1% |
-| 28 Feb | 1 | 2 | 4.61% | +1.9% | −1.1% |
-| 5 May | 1 | 1 | 1.40% | −3.2% | −3.4% |
-| 9 Jul | 0 | 2 | 1.28% | −4.1% | −2.2% |
-| 22 Jul | 3 | 0 | 1.67% | +4.1% | +0.1% |
-| 6 Aug | 3 | 0 | 2.21% | +3.8% | −0.6% |
-| 7 Aug | 2 | 0 | 1.73% | +4.2% | +3.9% |
-| 8 Aug | 1 | 1 | 1.87% | +3.2% | +1.7% |
-| 21 Aug | 0 | 2 | 1.35% | −3.5% | −2.0% |
-| 30 Sep | 0 | 2 | 1.81% | −0.3% | +0.1% |
-| 9 Oct | 1 | 1 | 1.29% | +2.7% | +3.0% |
+| Day | Pushes up | Down | Biggest | OGK-2 that day | IMOEX that day | News |
+|---|---|---|---|---|---|---|
+| ~~16 Jan~~ | 3 | 0 | 3.30% | +10.8% | +2.4% | market +2.4% |
+| 17 Jan | 1 | 1 | 1.75% | −0.4% | +1.1% | not found |
+| 20 Jan | 1 | 1 | 2.98% | −0.6% | −0.5% | not found |
+| 14 Feb | 3 | 0 | 8.39% | +0.7% | −0.6% | not found, rate decision that day |
+| 27 Feb | 1 | 1 | 2.01% | −4.3% | −1.1% | not found |
+| 28 Feb | 1 | 2 | 4.61% | +1.9% | −1.1% | not found |
+| ~~5 May~~ | 1 | 1 | 1.40% | −3.2% | −3.4% | market −3.4% |
+| ~~9 Jul~~ | 0 | 2 | 1.28% | −4.1% | −2.2% | market −2.2% |
+| 22 Jul | 3 | 0 | 1.67% | +4.1% | +0.1% | not found |
+| 6 Aug | 3 | 0 | 2.21% | +3.8% | −0.6% | not found |
+| ~~7 Aug~~ | 2 | 0 | 1.73% | +4.2% | +3.9% | market +3.9% |
+| 8 Aug | 1 | 1 | 1.87% | +3.2% | +1.7% | not found |
+| 21 Aug | 0 | 2 | 1.35% | −3.5% | −1.97% | not found |
+| 30 Sep | 0 | 2 | 1.81% | −0.3% | +0.1% | not found, waiting for dividends |
+| ~~9 Oct~~ | 1 | 1 | 1.29% | +2.7% | +3.0% | market +3.0% |
 
-**14 February** stands out the most. From 11:15 to 11:18 the price rose almost 8%, with 80 mln rubles traded in three minutes. TGK-1 moved after it only at 11:19. At 12:28 there was one more push, 3.4%, and half an hour later almost nothing was left of it. By the end of the day 0.7% was left of the whole rise. I didn't find any news.
+**News.** I searched for OGK-2 news around each of the 15 days, and for 16 January, 14 and 28 February, 22 July and 6 August I also read the market reviews. I didn't find any news of the company itself for any of them. I crossed out five days: the market moved more than 2%, and then a push in one stock means less. 10 are left.
+
+**14 February** stands out the most. From 11:15 to 11:18 the price rose almost 8%, with 80 mln rubles traded in three minutes. TGK-1 moved after it only at 11:19. At 12:28 there was one more push, 3.4%, and half an hour later almost nothing was left of it. By the end of the day 0.7% was left of the whole rise. OGK-2 was named [among the leaders](https://www.finmarket.ru/analytics/6342584), but nobody gave a reason. It was also a rate decision day, but the decision came at 13:30, after all three pushes.
 
 **28 February** is the closest to what the Bank of Russia describes. From 15:02 to 15:07 up 4.4%, and by 15:09 almost all of it was gone. TGK-1 and Mosenergo stood still.
 
-**22 July and 6 August** have three pushes up each. OGK-2 rose about 4% on each day, the neighbours and the market didn't.
+**22 July and 6 August** have three pushes up each. OGK-2 rose about 4% on each day, the neighbours and the market didn't. The report on power output came out on [24 July](https://research.rencap.ru/report/10770/download), two days later. On 6 August the market jumped on news about the talks, but [after 20:00](https://expert.ru/finance/peregovory-ozhivili-bykov), and the pushes were at 10:36, 15:33 and 17:02.
 
 ## What it doesn't prove
 
