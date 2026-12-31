@@ -31,6 +31,8 @@ The five days with several pushes: Kaluga and Voronezh on 18 July, Rosseti Volga
 
 21 more such days are among the ordinary ones. Some are next to the days from the list: 19 July for Kaluga and Voronezh, 9 August for Rosseti Volga, 5 September for ChMK.
 
+Later I checked the rule on [10 days with false information](rumours.md) from the same case: 3 of 10 have two pushes, and 3% of the days around them do.
+
 ## Data
 
 [The count, with softer and stricter rules](raw/shape.txt), [all pushes](raw/shape_events.csv).

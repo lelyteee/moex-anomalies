@@ -2,32 +2,67 @@
 
 [Русская версия](README.ru.md) · [Main page](../../README.md)
 
-I take days for which the Bank of Russia punished someone for manipulation and look for what they have in common. Two questions:
+Can ordinary candles show that someone moves the price of a stock on purpose? I took days for which the Bank of Russia has already punished someone, looked at how they look, made rules from them and went through the whole market of 2025 and 2026 with these rules.
 
-1. Can I see such a day on one-minute candles?
-2. Do these days have a common shape that I could use to search for others?
+**In short:**
 
-## Results so far
+- A single day almost never proves anything. The days from the Bank of Russia list are unusual all together, but only 4 of 17 stand out on their own.
+- The best sign is several pushes in a day without news and without a move of the market.
+- The rules found days that are not on the list. The most interesting one is [M.Video, 22 December 2025](mvideo.md).
+- Candles don't show who was trading.
 
-I checked all 17 cases where the price was pumped with trades.
+<img src="img/mvideo.svg" width="900" alt="M.Video: price from January 2025 and 22 December 2025 by minute">
 
-**1. These days are unusual, but only when I take them together.** The price closed higher than the day before in 16 cases of 17. On ordinary days the same stocks do it half the time.
+## How I got here
 
-To check that it's not luck, I took a random day from the same table for every case, and did it 100,000 times. Only 4 sets of 100,000 had an average rise as strong as this. I looked at 8 measures. The price change of the day was the strongest one, turnover is weaker (833 of 100,000).
+**1. Spikes left a question.** In [One-minute spikes](../flash/README.md) I found 171 cases when the price jumps in a minute. They don't tell if it was a mistake or someone did it on purpose. To learn the difference I needed examples where it's already known to be on purpose.
 
-**2. Only 4 of 17 stand out on their own:** Kaluga and Voronezh on 18 July, Rosseti Volga and ChMK. They rose 5% or more with at least three times the usual turnover.
+**2. First I worked out how people earn on it.** You can't just buy and sell higher: your own buying raises the price, your own selling drops it, and you get zero. Someone else is needed. I collected [9 schemes](schemes.md) from cases in the US, France and Russia, step by step and with numbers.
 
-**3. A simple search rule doesn't work.** If I look for "up 5% and turnover 3×" in all 424 days, I get these 4 days and 17 more that are not on the list.
+**3. I took the days named by the Bank of Russia.** Usually it gives only the year, but one case has both stocks and dates: [17 cases](cases.md). Together they are unusual. Only 4 random sets of days of 100,000 give the same average rise. But a simple rule "up 5% and three times the turnover" brings 17 extra days along with the 4 right ones.
 
-**4. The shape inside the day can say more than the numbers for the day.** On 1 November Krasny Oktyabr rose only 2.2%. But inside the day it looks like [scheme 3](schemes.md#3-pump-with-your-own-trades): at 14:51 the price jumped from 2768, by 14:58 it was at 2871, then it slid to 2794, and at 15:26 it fell to 2767 in one minute with a turnover of 2.5 mln rubles ([by minute](days/2023-11-01_KROT.md)).
+**4. I looked inside the day.** [Krasny Oktyabr, 1 November 2023](days/2023-11-01_KROT.md) rose only 2.2% over the day, but the whole pump is visible by minute: silence, a push, a top, a fall. I made the [push rule](shape.md) from it. 5 of 16 listed days have two pushes or more, and 5% of ordinary days do.
 
-<img src="img/2023-11-01_KROT.svg" width="800" alt="Krasny Oktyabr, 1 November 2023, price and turnover by minute">
+**5. I tried to find days that the Bank of Russia didn't name.** It wrote that [OGK-2](ogk2.md) was moved in 2025 but didn't say when. I got 10 candidates, 14 and 28 February among them.
 
-**5. The price doesn't always come back.** After 5 trading days 7 of 17 were lower than before the pump.
+**6. I made rules from other cases.** I took one sign from each scheme and [checked it on 251 stocks](rules.md). This is how I found [waves](waves.md): after Kaluga and Voronezh, two stocks from the list, 23 of 31 power sales stocks at least doubled in three weeks and crashed together on 10 August 2023. Another rule: after a rise of 50% in a month every fourth stock falls by 20% or more, usually it's every twentieth. But there is no trace before the news: 121 times the stock moved the same way, 123 the other way.
 
-**6. On 18 July two stocks from the list went up almost at the same time,** and six other power sales companies stood still ([details](days/2023-07-18_KLSB_VRSB.md)).
+**7. I went through the whole market.** The same push rule, [all stocks, 2025 and 2026 by minute](market.md). [Rusagro](days/2025-04-23_RAGR.md) and [M.Video](mvideo.md) come from here.
 
-**7. Inside the day the best sign is several pushes up.** 5 of 16 days from the list have it and only 5% of ordinary days. One push says nothing, it happens on every fourth ordinary day too. [Pushes inside the day](shape.md)
+**8. I checked myself with a second year.** If a stock is at the top of the list every year, it's just thin. OGK-2 was 2nd – 3rd in 2025 and only 26th in 2026. M.Video and VSMPO stopped standing out in 2026 too.
+
+**9. I came back to where I started.** I looked for [one-minute spikes in stocks](../flash/stocks.md): they are not a sign of a pump, listed days have no more of them than usual. I looked at [rate decision days](decisions.md): nobody hides pumps in them.
+
+**10. I finished the case.** Besides the 17 cases with trades it has [10 days with false information](rumours.md). They are much louder: the turnover is almost 10 times the usual, and with trades 1.4 times. The push rule hadn't seen these days before, and it worked on them too.
+
+## The most interesting days
+
+These days are not on the Bank of Russia list with dates.
+
+| Day | What happened | What speaks against |
+|---|---|---|
+| [M.Video, 22 December 2025](mvideo.md) | +10% in six minutes, no news, the market and a co-owner stand still, −11% in the next two days | people could be buying back shares sold short in a hurry |
+| [OGK-2, 14 and 28 February 2025](ogk2.md) | pushes up and back, neighbours stand still, the year matches the Bank of Russia case | the Bank of Russia didn't name the days |
+| [Rusagro, 23 April 2025](days/2025-04-23_RAGR.md) | four jumps of 5 – 10% on the day of a court hearing, the first one without news and the wrong way | it could be just a rumour |
+| [Slavneft-YANOS, 26 February 2026](waves.md#small-oil-companies-march-2026) | turnover 100 times the usual two days before the war in Iran, other oil companies stand still | one buyer is enough in an empty order book |
+| [TGK-14, 4 June 2025](market.md#the-brightest-days) | +27% by 11:28 without news | it had fallen by a third before that, it could be a rebound |
+| [Sollers, 21 July 2026](market.md#the-year-2026) | +73% at the top, turnover 165 times the usual | KAMAZ jumped together with it, and the price didn't come back |
+
+## Who is behind it
+
+My data can't tell. Candles have price and volume but no names, only the exchange and the Bank of Russia see them. I could look at who gained from the rise, but usually many people gain at once, and a match in time proves nothing. So it's very hard to guess who is behind it, and the project doesn't set out to do that.
+
+But I can see who the Bank of Russia found itself. [This list](https://smart-lab.ru/blog/1392609.php) (in Russian) has 10 of its reports for 2026, both on manipulation and insider trading:
+
+| Who | Cases |
+|---|---|
+| Worked with other people's money or orders: a bank consultant, a broker's trader, the head of an asset manager, a person with powers of attorney, an investor's assistant | 5 |
+| A top manager of the company itself | 1 |
+| A group of related companies and their owners | 1 |
+| Telegram channels | 1 |
+| The role is not named | 2 |
+
+In half of the cases it's a person trusted with other people's money, not the owner of the company.
 
 ## How it differs from spikes
 
@@ -40,45 +75,22 @@ In [One-minute spikes](../flash/README.md) the price also jumps and comes back. 
 | How it comes back | at once, sellers put their orders back | slides, then drops in one minute with 2.5 mln rubles of turnover |
 | Where | currency and futures | a small stock |
 
-A spike can be just a mistake. A pump needs time for other buyers to come.
+A spike can be just a mistake. A pump needs time for other buyers to come. In stocks there are spikes [every day](../flash/stocks.md), but they are rarely inside a push, in 12 – 14% of cases.
 
-## All 17 cases
+## What is where
 
-| Day | Stock | Change | Place | High of the day | Turnover vs usual | Place | After 5 days |
-|---|---|---|---|---|---|---|---|
-| [14 Jul 2023](days/2023-07-14_WUSH.md) | Whoosh | +0.2% | 13 of 27 | +0.8% | 0.5× | 26 of 27 | −1.0% |
-| [18 Jul 2023](days/2023-07-18_KLSB_VRSB.md) | Kaluga Sales Company | **+11.4%** | 2 of 26 | +12.5% | **9.2×** | 4 of 26 | +40.3% |
-| [18 Jul 2023](days/2023-07-18_KLSB_VRSB.md) | TNS energo Voronezh | **+23.2%** | 1 of 26 | +24.6% | **31.8×** | 2 of 26 | +44.2% |
-| [8 Aug 2023](img/2023-08-08_MRKV.svg) | Rosseti Volga | **+9.3%** | 1 of 26 | +10.6% | **6.5×** | 2 of 26 | +8.1% |
-| [4 Sep 2023](img/2023-09-04_CHMK.svg) | ChMK | **+5.0%** | 3 of 25 | +8.6% | **3.9×** | 3 of 25 | −4.0% |
-| [10 Oct 2023](img/2023-10-10_MRKZ.svg) | Rosseti North-West | +0.9% | 9 of 26 | +3.1% | 0.7× | 19 of 26 | +2.0% |
-| [17 Oct 2023](img/2023-10-17_SFIN.svg) | SFI | +2.0% | 4 of 26 | +2.2% | 0.6× | 15 of 26 | +6.6% |
-| [24 Oct 2023](img/2023-10-24_NSVZ.svg) | Nauka-Svyaz | +0.7% | 7 of 26 | +2.6% | 2.0× | 6 of 26 | −4.6% |
-| [27 Oct 2023](img/2023-10-27_KLSB.svg) | Kaluga Sales Company | −1.7% | 22 of 27 | +5.5% | 4.1× | 1 of 27 | −6.6% |
-| [1 Nov 2023](days/2023-11-01_KROT.md) | Krasny Oktyabr | +2.2% | 2 of 27 | +5.0% | 1.2× | 8 of 27 | −1.4% |
-| [20 Nov 2023](img/2023-11-20_IRKT.svg) | Yakovlev | +1.8% | 5 of 25 | +5.9% | 1.5× | 8 of 25 | −13.4% |
-| [13 Dec 2023](img/2023-12-13_MRKS.svg) | Rosseti Siberia | +5.8% | 7 of 27 | +10.2% | 2.2× | 9 of 27 | +28.6% |
-| [13 Dec 2023](img/2023-12-13_NKHP.svg) | NKHP | +3.9% | 9 of 27 | +7.7% | 1.2× | 13 of 27 | +25.0% |
-| [22 Jan 2024](img/2024-01-22_NKHP.svg) | NKHP | +2.7% | 4 of 23 | +3.0% | 0.9× | 12 of 23 | +1.7% |
-| [26 Jan 2024](img/2024-01-26_PMSBP.svg) | Permenergosbyt, pref. | +1.5% | 5 of 25 | +3.9% | 3.2× | 3 of 25 | +1.7% |
-| [30 Jan 2024](img/2024-01-30_HNFG.svg) | Henderson | +0.5% | 13 of 24 | +0.8% | 0.9× | 16 of 24 | +2.3% |
-| [14 Feb 2024](img/2024-02-14_HNFG.svg) | Henderson | +1.3% | 5 of 27 | +1.5% | 1.3× | 8 of 27 | −2.3% |
-
-"Change", "high of the day" and "after 5 days" are counted from the close of the day before. "Usual" is the median of the table. Place 1 is the biggest. The 4 days from point 2 are in bold. The link opens the page of the day, or the chart if there is no page yet.
-
-## Where the days come from and how I check
-
-**Why this case.** Usually the Bank of Russia gives only a year or a quarter. Here it named both the stocks and the exact days, so I can check them.
-
-**The days.** The Bank of Russia published the days when one person manipulated stocks ([case No. 177](https://www.cbr.ru/inside/inside_detect/table/?year=2024), in Russian). [RBC writes](https://www.rbc.ru/quote/amp/news/6759de2a9a794796d9df8c9b) that he ran a Telegram channel. In 17 cases he pumped the price with his own trades, sometimes several times a day, in 10 he spread false information. I haven't looked at these 10 yet.
-
-**The check.** I compare the day with the days around it for the same stock: 30 days before and 7 after. I take more days before, because after a pump the stock itself gets restless and is a bad "ordinary" one. Moscow time, main session, 10:00 – 18:39.
-
-**Numbers:** [raw/all_days.txt](raw/all_days.txt).
-
-## What else is here
-
-- [Known schemes](schemes.md): how people manipulate, step by step, and where the profit comes from. Examples from the US and Russia.
-- [Pushes inside the day](shape.md): the rule I use to look for a pump and how it worked.
-- [OGK-2, 2025](ogk2.md): the Bank of Russia didn't name the days, so I look for them myself.
-- `days/`: details for single days, with charts.
+| Page | About |
+|---|---|
+| [17 cases of the Bank of Russia](cases.md) | the table, the check, where the days come from |
+| [10 days with words](rumours.md) | the second part of the same case, false information |
+| [Known schemes](schemes.md) | how people manipulate, step by step, and where the profit comes from |
+| [Pushes inside the day](shape.md) | the main rule and how it worked |
+| [OGK-2, 2025](ogk2.md) | looking for days that the Bank of Russia didn't name |
+| [Search rules](rules.md) | six rules, what worked and what didn't |
+| [Waves](waves.md) | summer 2023 and March 2026 |
+| [The whole market](market.md) | 2025 and 2026, the brightest days, the check with a second year |
+| [M.Video](mvideo.md) | 22 December 2025 and its other days |
+| [Rate decision days](decisions.md) | whether pumps hide in them |
+| [Spikes in stocks](../flash/stocks.md) | how a spike differs from a pump, it's in the section on spikes |
+| `days/` | single days by minute: [Whoosh](days/2023-07-14_WUSH.md), [Kaluga and Voronezh](days/2023-07-18_KLSB_VRSB.md), [Krasny Oktyabr](days/2023-11-01_KROT.md), [Rusagro](days/2025-04-23_RAGR.md) |
+| `raw/` | all calculations |

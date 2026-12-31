@@ -110,6 +110,10 @@ Candles can't tell these apart, but they can show the steps. Ladder = the minute
 
 Who did it and why can't be seen in public data, only the exchange and the Bank of Russia see who sent the orders. What I can say: the anomaly comes back again and again, it's cheap, and the way money moves in it is clear.
 
+## And in stocks?
+
+The same detector on 102 stocks for 2025 and 2026. Spikes happen there every day, and I compared them with pumps: [Spikes in stocks](stocks.md).
+
 ## Raw data
 
 | File | What |

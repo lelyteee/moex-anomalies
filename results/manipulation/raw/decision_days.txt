@@ -1,0 +1,20 @@
+16 decision days of 2025 - 2026, 86 other Fridays, stocks with 20 mln+ a day, Moscow time
+rate at 13:30, press conference at 15:00. as_high: random sets of the same number of Fridays, of 20 000
+
+                    what             when  decision  other_fridays  as_high
+              own pushes           before       7.4            7.9    13974
+              own pushes         the rate       2.6            1.7      756
+              own pushes          between       1.1            0.7     2215
+              own pushes press conference       2.2            1.5      552
+              own pushes            after       5.2            4.3     2689
+  pushes with the market           before       6.8            2.3       78
+  pushes with the market         the rate      29.4            0.5        0
+  pushes with the market          between       0.2            0.3     8203
+  pushes with the market press conference       4.9            1.0      467
+  pushes with the market            after       1.6            1.9     8418
+              own spikes           before       6.8            5.9     5310
+              own spikes         the rate       7.8            1.3        0
+              own spikes          between       1.1            0.6     1869
+              own spikes press conference       4.1            1.2        0
+              own spikes            after       6.8            4.5     1576
+days with two own pushes          all day       2.3            2.3    10674

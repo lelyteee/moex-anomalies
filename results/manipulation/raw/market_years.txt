@@ -1,0 +1,79 @@
+2025: 98 stocks with 20 mln+ a day
+        own_pushes  days  by_chance  as_many_of_20000  mln_a_day
+ticker                                                          
+VSMO            65    18        7.7                 0       49.6
+MVID            60    16        6.7                 0       65.6
+MTLR            32     5        1.6               176     1235.0
+HYDR            33     6        2.3               202      118.7
+RAGR            54    10        5.2               238      380.8
+GTRK            77    15        9.6               328       78.4
+TRMK            44     7        3.1               390      127.0
+PRMD            67    12        7.2               438       34.9
+ETLN            62    12        7.3               455       27.2
+FESH            69    12        7.3               459      122.5
+OGKB: 18 days, by chance 14.3, place 2, level with it 1
+
+2026: 100 stocks with 20 mln+ a day
+        own_pushes  days  by_chance  as_many_of_20000  mln_a_day
+ticker                                                          
+WUSH            75    17        9.0                13      257.3
+OZPH            29     6        1.6                25       62.8
+IVAT            80    17       10.0                68       93.2
+GLRX            63    13        7.2                97       25.4
+MRKZ            91    20       13.0               112       23.6
+LENT            49     9        4.1               118      103.6
+DATA            65    13        7.3               123       51.5
+SNGSP           34     6        2.1               127     1009.0
+RASP            78    16       10.0               172       49.2
+IRKT            64    12        7.0               296       48.0
+OGKB: 11 days, by chance 12.7, place 26, level with it 2
+
+90 stocks are in both years. Rank correlation of candidate days 0.70, of days above chance 0.20
+        days_2025  by_chance_2025  as_many_of_20000_2025  days_2026  by_chance_2026  as_many_of_20000_2026
+ticker                                                                                                    
+OGKB           18            14.3                   2009         11            12.7                  16172
+MVID           16             6.7                      0         15            13.0                   5427
+VSMO           18             7.7                      0         13             8.7                    887
+IVAT           20            15.6                   1481         17            10.0                     68
+TGKN           17            11.8                    616         21            18.6                   5172
+RAGR           10             5.2                    238          8             5.2                   2216
+TGKA            4             4.0                  12221         10             5.8                    564
+MSNG            4             7.4                  19503          2             1.4                   8578
+
+2026, three or more own pushes came back, 20 mln+ a day: 17 days (daily prices end on 10 November)
+ticker       date  pushes  up  returned  biggest  mln_rub  day_%
+  MRKV 2026-02-16       3   2         3      1.8     39.0    5.7
+  MRKZ 2026-03-23       3   3         3      2.6      8.0    2.7
+  UGLD 2026-06-19       3   1         3      7.3   1144.7   -2.2
+  TGKN 2026-06-26       3   1         3      4.1      6.4   -5.9
+  SVAV 2026-07-21       4   3         3     12.0    310.7   50.8
+  SVAV 2026-08-04       4   3         3      2.4    122.2    9.5
+  LENT 2026-08-06       3   3         3      2.6     93.3    2.6
+  SVAV 2026-09-01       6   4         6      1.8     17.2   -3.0
+  EUTR 2026-09-14       4   4         3     12.5    147.2   18.7
+  TGKN 2026-09-15       5   1         3      1.6      9.0    0.0
+  VSEH 2026-10-16       5   3         3      3.3    136.0   -1.0
+  ETLN 2026-10-28       5   3         4      5.6     59.3    3.2
+  EUTR 2026-11-24       4   1         3     13.7     21.3    NaN
+  DIAS 2026-11-27       4   4         3      2.0     26.7    NaN
+  MRKU 2026-12-08       5   3         4      1.4     13.0    NaN
+  ETLN 2026-12-09       4   1         3      2.2     13.6    NaN
+  BAZA 2026-12-18       3   1         3      1.8     17.7    NaN
+
+Sollers, 2026-07-21: close of the day before 273.5, high 474.5 at 16:08 (+73.5%), last 412.5, turnover 3567 mln, usual in 2026 21.6 mln
+next days: 2026-07-15 274.0, 2026-07-16 236.5, 2026-07-17 238.5, 2026-07-20 273.5, 2026-07-21 412.5, 2026-07-22 377.5, 2026-07-23 358.0, 2026-07-24 365.0, 2026-07-27 384.5, 2026-07-28 372.0, 2026-07-29 378.5, 2026-07-30 378.5, 2026-07-31 376.0, 2026-08-03 385.0, 2026-08-04 421.5, 2026-08-05 415.5, 2026-08-06 410.0, 2026-08-07 403.5, 2026-08-10 411.5
+10:00 SVAV +10.8%  KMAZ +4.8%  SBER +1.9%
+10:10 SVAV +12.8%  KMAZ +4.8%  SBER +1.0%
+10:20 SVAV +26.3%  KMAZ +6.1%  SBER +1.0%
+11:00 SVAV +30.0%  KMAZ +6.6%  SBER +0.1%
+12:00 SVAV +20.7%  KMAZ +3.2%  SBER +0.0%
+14:00 SVAV +22.5%  KMAZ +1.4%  SBER -1.0%
+15:00 SVAV +29.3%  KMAZ +2.7%  SBER -0.3%
+15:55 SVAV +43.5%  KMAZ +3.6%  SBER -0.2%
+16:10 SVAV +61.1%  KMAZ +12.9%  SBER +0.5%
+16:45 SVAV +62.3%  KMAZ +19.3%  SBER +1.2%
+17:00 SVAV +59.6%  KMAZ +17.9%  SBER +1.5%
+18:00 SVAV +50.6%  KMAZ +9.8%  SBER +1.1%
+18:39 SVAV +46.4%  KMAZ +9.8%  SBER +0.5%
+23:40 SVAV +50.8%  KMAZ +9.8%  SBER +0.7%
+turnover by hour, mln: 07 10, 08 18, 09 6, 10 202, 11 157, 12 80, 13 78, 14 136, 15 529, 16 977, 17 522, 18 297, 19 191, 20 89, 21 109, 22 83, 23 82

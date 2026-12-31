@@ -1,0 +1,174 @@
+251 stocks, 1468 days, 2021-01-04 - 2026-11-10
+
+1. LONG RISE: +50% in 20 trading days. What happens in the next 20, against ordinary moments (from -10% to +10% in 20 days)
+rise of 50%+                          445 moments   after 20 days, against the index: median -5.4%, lower in 62%   fell 20%+ on the way: 25%
+  without July - September 2023       323 moments   after 20 days, against the index: median -8.1%, lower in 70%   fell 20%+ on the way: 24%
+ordinary                            14343 moments   after 20 days, against the index: median -0.9%, lower in 55%   fell 20%+ on the way: 5%
+
+2. WAVES: months when at least 5 stocks were up 50%+ in 20 days on the same day (the day with the most of them)
+2021-05-13 5 KZOSP, RZSB, RUSI, PRMB, KUZB
+2021-09-10 8 SMLT, MTLR, MTLRP, RASP, UWGN, BLNG, PRFN, UKUZ
+2021-10-13 11 LSNG, VRSB, VGSBP, RTSBP, LPSB, VRSBP, VGSB, KBSB, RTSB, KLSB, UKUZ
+2021-11-01 8 LSNG, DVEC, VRSB, VRSBP, IGST, SAGO, SAGOP, IGSTP
+2022-04-19 32 MTLR, POSI, FESH, UNAC, IRKT, DZRD, STSBP, KAZT, MRKS, TGKB, RKKE, USBN, DVEC, BLNG, VRSB, VGSBP, VLHZ, RTSBP, DZRDP, SARE, KAZTP, RUSI, PRFN, KROTP, KRSB, GAZAP, RTSB, KRSBP, KLSB, NAUK, NNSBP, UKUZ
+2023-01-11 8 UWGN, GTRK, LSNG, LIFE, BSPBP, KROT, VRSB, KLSB
+2023-02-08 9 MGTSP, RKKE, MSTT, KROT, BLNG, KROTP, MGTS, CHKZ, NAUK
+2023-03-01 7 MSTT, KROT, BLNG, KROTP, CHKZ, TGKBP, CNTLP
+2023-04-28 14 SVAV, MISBP, VGSBP, RTSBP, SARE, MISB, VGSB, SAGO, SAGOP, YRSB, TASB, RTSB, TASBP, YRSBP
+2023-05-03 9 MISBP, VGSBP, RTSBP, MISB, SAGOP, YRSB, TASB, RTSB, TASBP
+2023-06-05 6 FLOT, BANEP, SVAV, TGKN, GEMC, BSPBP
+2023-07-31 18 MRKU, TGKN, NKHP, GTRK, MRKS, TGKB, STSB, VRSB, TNSE, SARE, VRSBP, ASSB, PRFN, KBSB, YRSB, RTSB, ROST, PAZA
+2023-08-09 54 BSPB, FESH, NMTP, MRKV, MRKZ, TGKN, NKHP, GTRK, PMSBP, PMSB, STSBP, MRKS, TGKB, STSB, DVEC, VRSB, YKEN, MISBP, VGSBP, KCHEP, VLHZ, NKSH, RTSBP, TNSE, SLEN, TORSP, LPSB, CHMK, SARE, MISB, VRSBP, VGSB, ASSB, HIMCP, MRSB, KCHE, PRFN, KBSB, MAGE, SAGO, NNSB, TORS, YRSB, YKENP, KRSB, TASB, RTSB, KRSBP, TASBP, KLSB, ROST, YRSBP, SAREP, NNSBP
+2023-09-04 48 UNAC, IRKT, MRKZ, ROLO, NKHP, GTRK, RBCM, DZRD, CHGZ, MRKY, RKKE, KROT, VSYDP, YKEN, NSVZ, VGSBP, VSYD, KCHEP, NKSH, DZRDP, TNSE, SLEN, TORSP, LPSB, SARE, NFAZ, VGSB, ASSB, MRSB, KCHE, MRKK, IGST, TORS, ZVEZ, CHKZ, LVHK, DIOD, IGSTP, OMZZP, TASB, TASBP, KLSB, NAUK, ROST, KMEZ, UTAR, SAREP, PAZA
+2024-01-15 20 IRKT, UWGN, GTRK, TGKB, STSB, YKEN, MISBP, KCHEP, RTSBP, LPSB, SARE, MISB, VRSBP, ASSB, KCHE, KBSB, NNSB, YRSB, RTSB, NNSBP
+2024-04-16 6 RBCM, VJGZP, BRZL, LPSB, SAGOP, OMZZP
+2025-01-22 12 SMLT, RNFT, MRKZ, ETLN, MISBP, RTSBP, MISB, KBSB, YRSB, RTSB, YRSBP, NNSBP
+2026-03-17 7 JNOS, VJGZ, CHGZ, VJGZP, MFGSP, JNOSP, MFGS
+2026-04-02 7 JNOS, VJGZ, CHGZ, VJGZP, MFGSP, JNOSP, RUSI
+2026-07-23 5 JNOS, VJGZ, CHGZ, VJGZP, JNOSP
+2026-08-14 15 SMLT, WUSH, SGZH, SELG, SFIN, IVAT, UNAC, IRKT, UWGN, ROLO, SVAV, LIFE, YKEN, DZRDP, NFAZ
+2026-11-09 7 VKCO, LSRG, USBN, LPSB, SAGO, SAGOP, UKUZ
+
+power sales companies, 31 stocks. Months when at least 5 of them were up 50%+ in 20 days on the same day:
+   2021-10-13 9
+   2021-11-01 5
+   2023-04-28 13
+   2023-05-03 9
+   2023-07-31 9
+   2023-08-09 30
+   2023-09-01 12
+   2024-01-15 13
+   2025-01-22 8
+
+summer 2023
+2023-07-17 median x1.00   KLSB x1.00   VRSB x1.00   IMOEX2 x1.00
+2023-07-18 median x1.01   KLSB x1.12   VRSB x1.23   IMOEX2 x1.01
+2023-07-19 median x1.05   KLSB x1.43   VRSB x1.54   IMOEX2 x1.01
+2023-07-25 median x1.12   KLSB x1.41   VRSB x1.44   IMOEX2 x1.02
+2023-08-01 median x1.34   KLSB x1.44   VRSB x1.60   IMOEX2 x1.06
+2023-08-07 median x1.71   KLSB x1.64   VRSB x1.99   IMOEX2 x1.05
+2023-08-09 median x2.69   KLSB x2.48   VRSB x2.41   IMOEX2 x1.07
+2023-08-10 median x2.27   KLSB x2.15   VRSB x2.18   IMOEX2 x1.08
+2023-09-29 median x2.10   KLSB x1.90   VRSB x2.10   IMOEX2 x1.07
+2023-12-29 median x1.35   KLSB x1.43   VRSB x1.41   IMOEX2 x1.06
+10 August 2023: 27 of 31 fell by 10% or more, median -22.2%; index +1.4%
+doubled against 17 July by 9 August: 23 of 31
+first day with +10% and 5x turnover from 18 July:
+   2023-07-18 KLSB, VRSB
+   2023-07-19 KBSB
+   2023-07-20 ASSB
+   2023-07-21 SARE
+   2023-07-25 YRSB
+   2023-07-26 NNSB
+   2023-07-27 RTSB, STSB
+   2023-07-28 MISB
+   2023-07-31 VRSBP, RTSBP
+   2023-08-01 TNSE, VGSB
+   2023-08-02 MISBP, NNSBP
+   2023-08-03 YRSBP, PMSBP, DVEC
+   2023-08-07 MRSB, TASB, TASBP, SAREP, PMSB, KRSBP
+   2023-08-08 STSBP, SAGO, LPSB, KRSB, VGSBP
+   2023-08-09 SAGOP
+
+small oil companies, 27 February 2026 = 1
+JNOS  highest x2.80 on 2026-03-19, 1 June x1.30, median turnover in January 0.4 mln, in March 67.0 mln
+VJGZ  highest x2.48 on 2026-04-02, 1 June x1.55, median turnover in January 1.4 mln, in March 20.8 mln
+CHGZ  highest x3.36 on 2026-04-02, 1 June x1.40, median turnover in January 0.6 mln, in March 16.1 mln
+MFGS  highest x1.99 on 2026-03-19, 1 June x1.02, median turnover in January 4.0 mln, in March 28.4 mln
+ROSN  highest x1.30 on 2026-03-20, 1 June x0.99, median turnover in January 972.5 mln, in March 12425.6 mln
+SIBN  highest x1.10 on 2026-03-18, 1 June x1.00, median turnover in January 222.2 mln, in March 537.5 mln
+LKOH  highest x1.11 on 2026-03-18, 1 June x0.94, median turnover in January 3882.2 mln, in March 5487.6 mln
+TATN  highest x1.26 on 2026-03-30, 1 June x1.13, median turnover in January 712.3 mln, in March 2836.9 mln
+CHGZ has no candles: 2026-04-06, 2026-04-07, 2026-04-08, 2026-04-09, 2026-04-10, 2026-04-13, 2026-04-14
+Slavneft-YANOS before 28 February 2026: close, turnover in mln rubles, Rosneft close
+   2026-02-02 19.06 1.2 401.35
+   2026-02-03 19.8 2.3 400.55
+   2026-02-04 19.68 0.7 400.65
+   2026-02-05 20.42 3.5 396.35
+   2026-02-06 20.28 1.7 394.8
+   2026-02-09 23.58 18.1 391.55
+   2026-02-10 22.98 7.9 389.55
+   2026-02-11 21.74 3.0 391.25
+   2026-02-12 21.28 8.8 391.8
+   2026-02-13 23.16 7.6 390.3
+   2026-02-16 22.5 3.4 388.5
+   2026-02-17 22.28 2.2 389.8
+   2026-02-18 22.0 0.8 391.65
+   2026-02-19 22.24 0.6 394.35
+   2026-02-20 22.0 1.1 395.65
+   2026-02-23 22.64 0.6 397.2
+   2026-02-24 23.84 3.4 390.7
+   2026-02-25 26.2 12.0 391.4
+   2026-02-26 25.72 44.2 390.3
+   2026-02-27 23.6 18.1 394.25
+   2026-03-02 26.0 27.0 435.8
+   2026-03-03 31.68 70.2 443.3
+
+other illiquid stocks (under 5 mln a day in January 2026, not oil and gas), highest price from 27 February to 3 April 2026
+99 stocks, median x1.00, x1.5 or more: 1 (RUSI)
+earlier rises of Rosneft: +12% or more in 25 days, the highest gain of each stock in the same 25 days, %
+      from         to  ROSN  JNOS  VJGZ  CHGZ  MFGS
+2021-01-29 2021-03-09  20.0   0.0   0.0   2.0   7.0
+2021-08-31 2021-10-05  23.0  25.0  32.0   1.0  20.0
+2022-08-05 2022-09-09  19.0  19.0   2.0   8.0  25.0
+2022-09-30 2022-11-07  35.0  22.0  12.0  16.0  10.0
+2023-05-05 2023-06-13  27.0  14.0   6.0   7.0  21.0
+2023-07-25 2023-08-29  14.0  17.0  14.0   0.0  11.0
+2023-09-22 2023-10-27  17.0   4.0   3.0 189.0  14.0
+2024-11-18 2024-12-23  21.0   3.0   0.0   0.0   1.0
+2025-07-11 2025-08-15  21.0  15.0  11.0  25.0   8.0
+2026-02-13 2026-03-20  31.0 185.0 133.0  92.0  94.0
+2026-07-06 2026-08-10  18.0  84.0  60.0  81.0  38.0
+2026-09-04 2026-10-09  19.0   9.0   3.0   5.0  13.0
+before 2026: 9 rises, Rosneft median 21%, the four small ones 10%, a small one beat Rosneft 7 times of 36
+
+3. PAIRS: both stocks +5% against the market with 5x turnover on the same day
+expected and shuffled: the days of every stock are shuffled inside each month, so hot months stay hot
+the best pair of all 31334 in 200 shuffles: usually 9 common days, at most 12
+    a     b  common  days_a  days_b  expected                                                                                                 names
+ KBSB  RTSB      19      50      64       5.6                                                         ТНС энерго Кубань / ТНС энерго Ростов-на-Дону
+YRSBP NNSBP      17      46      46       3.8 ТНС энерго Ярославль - привилегированные акции / ТНС энерго Нижний Новгород - привилегированные акции
+ NSVZ  NAUK      16      34      34       2.6                                                                               Наука-Связь / НПО Наука
+VRSBP  RTSB      16      38      64       3.6                              ТНС энерго Воронеж - привилегированные акции / ТНС энерго Ростов-на-Дону
+ TNSE  RTSB      16      40      64       4.1                                                                ТНС энерго / ТНС энерго Ростов-на-Дону
+MISBP  YRSB      16      49      48       4.5                                  ТНС энерго Марий Эл - привилегированные акции / ТНС энерго Ярославль
+MISBP RTSBP      16      49      55       4.8   ТНС энерго Марий Эл - привилегированные акции / ТНС энерго Ростов-на-Дону - привилегированные акции
+ YRSB  RTSB      16      48      64       4.9                                                      ТНС энерго Ярославль / ТНС энерго Ростов-на-Дону
+ MRKS  MRKY      15      51      35       2.2                                                                           Россети Сибирь / Россети Юг
+ CHKZ OMZZP      15      36      52       2.8           Челябинский кузнечно-прессовый завод / ОМЗ (Группа Уралмаш-Ижора) - привилегированные акции
+ TGKN  TGKB      15      43      34       2.9                                                                                        ТГК-14 / ТГК-2
+ NNSB YRSBP      15      47      46       3.6                           ТНС энерго Нижний Новгород / ТНС энерго Ярославль - привилегированные акции
+RTSBP  KBSB      15      55      50       3.8                               ТНС энерго Ростов-на-Дону - привилегированные акции / ТНС энерго Кубань
+RTSBP  YRSB      15      55      48       4.1                            ТНС энерго Ростов-на-Дону - привилегированные акции / ТНС энерго Ярославль
+MISBP YRSBP      15      49      46       4.4        ТНС энерго Марий Эл - привилегированные акции / ТНС энерго Ярославль - привилегированные акции
+MISBP  RTSB      15      49      64       4.8                             ТНС энерго Марий Эл - привилегированные акции / ТНС энерго Ростов-на-Дону
+VRSBP  KBSB      14      38      50       3.0                                      ТНС энерго Воронеж - привилегированные акции / ТНС энерго Кубань
+RTSBP VRSBP      14      55      38       3.2    ТНС энерго Ростов-на-Дону - привилегированные акции / ТНС энерго Воронеж - привилегированные акции
+ NNSB  YRSB      14      47      48       3.7                                                     ТНС энерго Нижний Новгород / ТНС энерго Ярославль
+ VRSB  KLSB      14      43      30       3.8                                                      ТНС энерго Воронеж / Калужская сбытовая компания
+MISBP  KBSB      14      49      50       3.8                                     ТНС энерго Марий Эл - привилегированные акции / ТНС энерго Кубань
+ YRSB NNSBP      14      48      46       3.9                           ТНС энерго Ярославль / ТНС энерго Нижний Новгород - привилегированные акции
+ KBSB  YRSB      14      50      48       4.0                                                              ТНС энерго Кубань / ТНС энерго Ярославль
+MISBP  TNSE      14      49      40       4.2                                            ТНС энерго Марий Эл - привилегированные акции / ТНС энерго
+ RTSB NNSBP      14      64      46       4.3                      ТНС энерго Ростов-на-Дону / ТНС энерго Нижний Новгород - привилегированные акции
+ NNSB  RTSB      14      47      64       4.6                                                ТНС энерго Нижний Новгород / ТНС энерго Ростов-на-Дону
+MISBP NNSBP      14      49      46       4.7  ТНС энерго Марий Эл - привилегированные акции / ТНС энерго Нижний Новгород - привилегированные акции
+VRSBP  YRSB      13      38      48       2.5                                   ТНС энерго Воронеж - привилегированные акции / ТНС энерго Ярославль
+VRSBP NNSBP      13      38      46       2.6   ТНС энерго Воронеж - привилегированные акции / ТНС энерго Нижний Новгород - привилегированные акции
+ MISB  NNSB      13      47      47       3.2                                                      ТНС энерго Марий Эл / ТНС энерго Нижний Новгород
+NSVZ NAUK 2021-02-18, 2023-01-27, 2023-01-30, 2023-03-01, 2023-07-19, 2023-08-15, 2023-08-28, 2023-08-29, 2024-02-29, 2024-09-11, 2025-01-16, 2025-02-26, 2025-08-06, 2025-12-17, 2026-06-19, 2026-06-24
+CHKZ OMZZP 2021-08-13, 2021-09-14, 2021-10-22, 2021-11-02, 2021-11-26, 2022-07-11, 2022-10-31, 2023-01-26, 2023-02-08, 2023-08-14, 2023-10-20, 2023-10-23, 2023-10-24, 2024-09-30, 2026-08-11
+
+4. BEFORE A JUMP: sudden jumps after 10 quiet days (no day over 5%), turnover 3x and 5 mln+ rubles usually
+   'same' = in the 5 days before the stock already moved 3%+ in the same direction, 'against' = 3%+ the other way
+   up   7%+: 581 jumps, same 121, against 123, median -0.2%
+   down 7%+: 185 jumps, same 46, against 38, median +0.3%
+   up   10%+: 247 jumps, same 49, against 60, median -0.5%
+   down 10%+: 87 jumps, same 23, against 20, median +0.4%
+   index, 2025, 253 days: 55 moves of 0.7%+ in 5 minutes (without 13:20 - 13:35 on rate days). 15 minutes before: same direction 16, against 21, flat 18
+
+5. THERE AND BACK: 0.5%+ in 30-60 seconds and 2/3 of it gone in the next 2 minutes
+   784 stock-days, 21 stocks, 40 days from 2026-10-26
+   morning  there and back  372   per hour of trading, all stocks and days: 131
+   main     there and back  576   per hour of trading, all stocks and days: 67
+   evening  there and back  171   per hour of trading, all stocks and days: 33

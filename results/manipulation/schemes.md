@@ -2,30 +2,30 @@
 
 [Русская версия](schemes.ru.md) · [Manipulation](README.md) · [Main page](../../README.md)
 
-Here I collect schemes that were uncovered in the US and Russia: what a person did step by step, where the profit came from and what trace it leaves on a chart.
+Here I collect schemes that were uncovered in the US, France and Russia: what a person did step by step, where the profit came from and what trace it leaves on a chart.
 
 Examples marked "made-up" are mine, to show the arithmetic. All other numbers are from the documents.
 
 ## Where the price comes from
 
-Nobody sets the price of a stock. The number on the chart is the price of the last trade, that's all.
+The price on a chart is the price of the last trade. A trade happens when someone accepts an order that is already in the order book. So the price is moved by whoever is ready to take several orders in a row.
 
-Trades come from the order book. It's a list of orders: who is ready to sell or buy and at what price. A made-up example, the last trade was at 100 and the sellers stand like this:
+A made-up example. The last trade was at 100, and these sell orders are in the book:
 
-| Price | Shares for sale |
+| Price | Shares |
 |---|---|
 | 100 | 50 |
 | 100.5 | 30 |
 | 101 | 40 |
 | 103 | 20 |
 
-Someone comes and buys 120 shares at any price. He takes 50 at 100, 30 at 100.5 and 40 at 101, 12,055 rubles in total. The last trade was at 101, so the chart shows +1%. The next seller is already at 103.
+A market order for 120 shares takes the first three lines: 50 at 100, 30 at 100.5 and 40 at 101. It costs 12,055 rubles. The last trade was at 101, the chart shows +1%, and the next seller is already at 103.
 
-Only 120 shares were sold, but all of them became more expensive. If the company has a million shares, on paper it's worth a million rubles more, and the person spent 12 thousand.
+Now all shares of the company are counted at the new price, not only these 120. If there are a million of them, the market value grew by a million rubles on a trade of 12 thousand. Most of the schemes below live on this difference.
 
-**Why it doesn't work with every stock.** Big companies have thousands of orders at every price step, 12 thousand rubles won't move anything there. In small ones the order book is almost empty.
+**What the size of the move depends on.** On how many orders stand near the price. Sber has thousands of them at every price step, and nobody will notice such a purchase. In an illiquid stock the book is almost empty, and it's enough to move the price by percents.
 
-**Why the price doesn't fall back at once.** Sellers see the rise and put their orders higher. Others see it and buy too. If nobody comes, the price goes back as soon as the person starts selling: he eats the buy orders in the same way, only down.
+**Will the price come back.** If there are no other buyers, it will: when selling, the same person takes the buy orders and drops the price back. If others noticed the rise and came, the price can stay up or go further.
 
 ## Why you can't just buy and sell higher
 
@@ -37,8 +37,8 @@ So to earn something I need someone else. In all the schemes below it's one of t
 
 | Where the profit comes from | Schemes |
 |---|---|
-| There is a bigger position nearby that depends on the same price | 1, 2 |
-| Other people buy after me and I sell to them | 3, 4, 5 |
+| There is a bigger position nearby that depends on the same price | 1, 2, 7 |
+| Other people buy after me and I sell to them | 3, 4, 5, 8, 9 |
 | I know the news before the others | 6 |
 
 ## 1. Push the close
@@ -116,6 +116,8 @@ The fund made about 45 mln dollars on that whole day. This includes its other po
 
 [Moscow Exchange](https://fs.moex.com/f/20501/2.pdf) (in Russian).
 
+**The same kind of case, but with a known profit.** US, AeroCentury stock, 13 May 2021, the SEC's version. From 14:45 to 14:56 one person bought 31,800 shares with 22 orders in a row. To keep the price from falling he put 9 more buy orders below, which he didn't intend to fill (this is already [scheme 5](#5-show-fake-orders-spoofing)). Buyers began to offer 8.50 instead of 7.35. In 10 seconds he sold everything and cancelled the orders. The profit is 19,456 dollars for 11 minutes, and he did it more than a thousand times. [SEC complaint](https://www.sec.gov/files/litigation/complaints/2026/comp26532.pdf).
+
 ## 4. Buy, recommend, sell
 
 **Case:** Atlas Trading, US, 2020 – 2022. Everything below is what the prosecution says. As of November 2026 there was no trial yet.
@@ -188,6 +190,80 @@ All of it took about 2/3 of a second.
 
 [SEC](https://www.sec.gov/litigation/litreleases/2015/lr23319.htm).
 
+**A similar footprint, but nobody has been named.** 23 March 2026, 6:49 in the morning in New York. About 6,200 oil futures worth 580 mln dollars were traded in one minute. At 7:04 the US president wrote about talks with Iran, oil fell and stocks rose. The [Financial Times](https://www.investing.com/news/economy-news/traders-placed-580m-in-oil-bets-minutes-before-trumps-iran-post-4576418) counted it, [CNBC](https://www.cnbc.com/2026/03/23/volume-in-stock-and-oil-futures-surged-minutes-before-trumps-market-turning-post.html) noticed the same.
+
+## 7. Move the stock with orders, earn on a warrant
+
+**Case:** decision of the French regulator AMF, February 2025. Three private individuals, 2018 – 2021. I took it because there is no fund and no hackers here, just a private trader.
+
+**What a warrant is.** A security whose price depends on a stock. A put warrant gets more expensive when the stock gets cheaper. A bank sets its price from the middle between the best order to buy the stock and the best order to sell it. No trade in the stock is needed for that, an order is enough.
+
+**Why in the evening.** Paris is closed, the stock trades only on small German venues and the order book is almost empty. One order moves the middle.
+
+**Step by step, Alstom, 12 November 2019:**
+
+| Time | What he did | Middle |
+|---|---|---|
+| | | 38.150 |
+| 21:13:15 | order to buy 141 shares at 38.36 | 38.225 |
+| 21:13:17 | buys 9,500 put warrants at 0.212, they got cheaper | |
+| 21:13:29 | cancels the order | 38.150 |
+| 21:14:24 | order to sell 141 shares at 37.66 | 37.935 |
+| 21:14:25 | sells the warrants at 0.270, they got more expensive | |
+| 21:14:36 | cancels the order | 38.150 |
+
+**Where the profit comes from.** 9,500 × (0.270 − 0.212) = 551 euros in 68 seconds. The order for 141 shares is about 5,400 euros, and it wasn't even filled.
+
+They did it 250 times on 39 stocks, cancelled almost all the orders (98.6% and more) and earned about 114 thousand euros. The fines are 590 thousand in total.
+
+**Who pays.** The one who quoted the warrant.
+
+**Footprint.** Visible in the order book: an order appears, the middle moves, the order disappears.
+
+**Looks similar, but legal.** Someone changed their mind and cancelled an order. But not 250 times, each time right after a trade in the warrant.
+
+[AMF decision](https://www.amf-france.org/sites/institutionnel/files/private/2025-02/san-2025-02_0.pdf) (in French), [short version](https://www.amf-france.org/en/news-publications/news-releases/enforcement-committee-news-releases/amf-enforcement-committee-fines-three-individuals-total-eu590000-price-manipulation).
+
+## 8. Buy from other people's accounts
+
+**Case:** shares of Lotus Bio-Technology, US. Everything below is the prosecution's version.
+
+**Step by step:**
+
+1. The participants collect a lot of shares of a small company that almost nobody trades.
+2. Hackers break into brokerage accounts of ordinary people, at least 7 here.
+3. These accounts buy the stock.
+4. In the same minutes the participants sell theirs. Here they sold 7.75 mln shares for almost 1.1 mln dollars.
+
+**Where the profit comes from.** In scheme 3 you have to wait for someone to come and buy. Here they made the buyer themselves, with other people's money.
+
+**Who pays.** The owners of the hacked accounts.
+
+**Footprint.** The same push as in scheme 3. Candles can't tell them apart.
+
+[Review of the case](https://www.dandodiary.com/2026/11/articles/market-manipulation/pump-and-dump-scheme-highlights-growing-intersection-of-securities-fraud-and-cyber-risk/).
+
+## 9. Raise it for weeks and crash it in a day
+
+**Case:** OrangeKloud (ORKT), Nasdaq, 2024. The SEC's version. There are 10 such companies in the complaint.
+
+**Step by step:**
+
+1. On 25 July 2024 the company goes public at 4.75 dollars. The group buys shares on the exchange and from the first owners. By October it has 56.9% of all shares that can be bought at all.
+2. Ads on social networks in the name of well-known investors invite people to an "investment club" on WhatsApp. At first it recommends ordinary big companies, so that people trust it.
+3. Then everyone is told to buy ORKT and send a screenshot. They are promised 10 dollars.
+4. On 23 October the price is 7.61. On 24 October it closes at 1.85, minus 76% in a day.
+
+**Where the profit comes from.** Members of the club buy, the group sells to them. By the SEC's count it's 22 mln dollars on all 10 companies.
+
+**Who pays.** Members of the club: they were told to hold.
+
+**Footprint.** A long rise without news and a crash in one day. Bloomberg [counted](https://www.bloomberg.com/graphics/2026-wall-street-apparent-pump-and-dump-investor-scam/) that about 16 bln dollars disappeared in such crashes since 2023.
+
+**Looks similar, but legal.** The stock rose on expectations and they didn't come true.
+
+[SEC complaint](https://www.sec.gov/files/litigation/complaints/2026/comp26710.pdf).
+
 ## What I can look for in Russia
 
 | Scheme | Visible on one-minute candles? | Where to look on MOEX |
@@ -198,6 +274,11 @@ All of it took about 2/3 of a second.
 | Buy, recommend, sell | yes, if the time of the post is known | Telegram channels |
 | Fake orders | no | only an order book recording |
 | News earlier | yes, if the time of the news is known | rate decisions, reports, dividends |
+| Stock and warrant | no | an order book recording, evening and morning, a stock and its futures |
+| Other people's accounts | yes, but it looks the same as a pump | illiquid stocks |
+| Raising for weeks | yes, even on daily prices | small stocks after +50% in a month |
+
+I turned this table into [rules](rules.md) and checked them on the whole market.
 
 ## Russian cases without dates
 

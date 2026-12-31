@@ -1,0 +1,99 @@
+2026: 251 stocks, 63427 stock-days, 13408 pushes, own 10587
+candidate days, two or more own pushes: 1824, that is 2.9% of all stock-days
+
+stocks with the most candidate days
+  GTRK    31 of 259 days   ГТМ
+  RKKE    28 of 259 days   РКК Энергия им.С.П.Королева
+  MGKL    27 of 259 days   МГКЛ
+  NKHP    27 of 259 days   НКХП
+  DELI    26 of 259 days   Делимобиль
+  DZRD    25 of 257 days   Донской завод радиодеталей
+  EVRZ    23 of 159 days   Акции обыкновенные ЕВРАЗ НТМК
+  BSPBP   23 of 257 days   Банк Санкт-Петербург
+  MRKY    23 of 259 days   Россети Юг
+  JNOS    22 of 257 days   Славнефть ЯНОС
+  MSTT    21 of 259 days   Мостотрест
+  PMSBP   21 of 259 days   Пермэнергосбыт - акции привилегированные
+  TGKN    21 of 259 days   ТГК-14
+  PMSB    21 of 259 days   Пермэнергосбыт
+  BAZA    20 of 257 days   ГК БАЗИС
+  MRKZ    20 of 259 days   Россети Северо-Запад
+  TGKB    20 of 259 days   ТГК-2
+  KAZT    19 of 259 days   КуйбышевАзот
+  VJGZ    19 of 257 days   Варьеганнефтегаз
+  NKNC    19 of 259 days   Нижнекамскнефтехим
+  RBCM    19 of 259 days   РБК
+  LSNG    19 of 259 days   Россети Ленэнерго
+  MRKU    19 of 259 days   Россети Урал
+  KZOS    19 of 259 days   Казаньоргсинтез
+  EUTR    19 of 256 days   ЕвроТранс
+
+the strongest days: most pushes that came back, then most pushes
+ticker       date  pushes  up  down  returned  biggest  mln_rub
+  SVAV 2026-09-01       6   4     2         6     1.83    17.16
+  LVHK 2026-04-03       8   5     3         5     6.67    17.71
+  STSB 2026-04-30       7   2     5         5     8.15     8.05
+ NKNCP 2026-11-09       6   4     2         5     4.38    13.86
+  APTK 2026-12-29       6   5     1         5     2.79    37.20
+  TASB 2026-04-23       5   1     4         5     8.02     4.80
+  RUSI 2026-04-02       5   2     3         5     5.83    10.75
+ STSBP 2026-10-30       5   5     0         5     4.85     9.51
+  USBN 2026-11-09       5   3     2         5     3.69    14.33
+  JNOS 2026-02-26       5   4     1         5     2.98     4.98
+  GEMA 2026-07-13       5   1     4         5     2.49     7.92
+  UTAR 2026-03-05       6   4     2         4     6.91    12.09
+  DVEC 2026-09-18       6   5     1         4     6.88     7.58
+  BRZL 2026-01-28       6   5     1         4     6.53    25.25
+  ASSB 2026-01-23       6   4     2         4     3.23     7.84
+  SAGO 2026-11-30       6   4     2         4     3.19     4.36
+  ETLN 2026-10-28       5   3     2         4     5.64    59.26
+  KROT 2026-03-23       5   3     2         4     4.57     8.69
+  UNKL 2026-01-09       5   3     2         4     3.20     3.40
+  APTK 2026-11-26       5   3     2         4     1.46    10.32
+  MRKU 2026-12-08       5   3     2         4     1.43    12.96
+  SARE 2026-05-08       4   3     1         4     9.08     4.21
+  TASB 2026-04-21       4   2     2         4     8.26     3.76
+ MFGSP 2026-03-23       4   2     2         4     5.74     6.45
+  MGTS 2026-05-21       4   2     2         4     5.69     3.05
+  TNSE 2026-04-22       4   3     1         4     4.14     4.60
+  KMAZ 2026-07-21       4   3     1         4     3.86    25.46
+  STSB 2026-01-08       7   4     3         3     6.68     5.26
+  AKRN 2026-09-15       7   1     6         3     1.89    13.15
+  CHGZ 2026-06-30       6   0     6         3     6.67    11.38
+  KAZT 2026-10-13       6   4     2         3     6.46    17.22
+ VJGZP 2026-05-21       6   3     3         3     5.22     4.81
+ SAREP 2026-01-27       5   3     2         3    12.27     8.41
+  RGSS 2026-12-03       5   3     2         3    10.59     6.35
+ VJGZP 2026-03-20       5   4     1         3     7.61    21.98
+  MRSB 2026-10-30       5   4     1         3     7.57     8.78
+  UNKL 2026-10-19       5   3     2         3     7.25     7.21
+  APRI 2026-06-18       5   3     2         3     6.41     3.96
+  TTLK 2026-03-23       5   5     0         3     6.20    13.56
+  RUSI 2026-07-31       5   2     3         3     5.92     3.35
+
+the same minutes in several companies: 3 or more others pushed the same way within 5 minutes, but the market stood still
+  2026-06-22 down 10:22 - 17:55  ABRD, ALRS, APTK, AQUA, BANEP, BAZA, BELU, BSPB, BSPBP, BTBR, CARM, DATA, DELI, DIAS, DOMRF, ELFV, ENPG, ETLN, FESH, GEMC, GLRX, GTRK, HNFG, KMAZ, KZOS, LIFE, LSNGP, MOEX, MRKC, MRKS, MRKU, MRKY, MRKZ, MRSB, MSRS, MTLRP, NKHP, NKNC, NLMK, NSVZ, OGKB, OKEY, OZPH, PRMD, RBCM, ROLO, SELG, SFIN, SGZH, SVAV, SVET, SVETP, TGKA, TGKN, TRMK, UNAC, UPRO, UWGN, VKCO, VSEH, VSMO, WUSH
+  2026-11-19 down 12:59 - 16:43  ABIO, ABRD, APTK, ASTR, BANE, BELU, BLNG, BSPB, BTBR, CBOM, CHMF, DIAS, ELFV, ETLN, GECO, GTRK, KROT, LEAS, LIFE, LPSB, MGNT, MGTSP, MRKY, MSTT, MTLRP, NKHP, NKNC, NVTK, OGKB, PRMD, RAGR, RASP, RBCM, RZSB, SAGO, SFIN, SNGS, SVAV, TGKA, TGKN, TRMK, UGLD, UWGN, WUSH
+  2026-07-27 up   10:05 - 16:18  AFLT, BRZL, BSPBP, DELI, DIAS, ELFV, ENPG, FEES, FIXR, HYDR, IRKT, KRKOP, LIFE, MGTSP, MRKC, MRKK, NKHP, NKNC, NSVZ, OZPH, POSI, RDRB, RENI, ROLO, SFIN, SNGS, SOFL, TGKA, TGKB, TGKN, UPRO, UWGN, VRSB, VSEH, YAKG
+  2026-04-29 down 10:17 - 18:09  APTK, ASTR, CHMF, DELI, ELFV, ETLN, FEES, GEMA, GLRX, IRKT, KAZT, LIFE, LSNG, MDMG, MGNT, MISBP, MRKU, MSRS, MTLRP, MVID, OGKB, OZPH, PLZL, PRMD, RAGR, RBCM, SARE, SGZH, VSMO, WUSH
+  2026-06-08 down 10:06 - 18:12  APTK, ASTR, BELU, BTBR, CHGZ, DATA, ELFV, EUTR, FEES, HNFG, IRKT, IVAT, KFBA, KMAZ, MFGSP, MRKC, MRKU, MRKY, MSTT, MTLRP, NKNCP, OGKB, PRFN, ROLO, RTKMP, SELG, STSB, SVET, TRMK, UWGN
+  2026-08-14 down 11:26 - 13:50  AKRN, ALRS, APRI, DIAS, ELFV, ETLN, HYDR, IVAT, LKOH, LSNG, MBNK, MRKP, MRKU, MRKV, MRKZ, MSNG, MTLRP, NKHP, NMTP, OZPH, PMSB, RENI, RGSS, ROLO, RTKM, RTKMP, SOFL, STSB, TGKN, UWGN, VRSB
+  2026-11-05 up   10:11 - 16:05  ABIO, ABRD, CBOM, DATA, DELI, ETLN, GECO, GLRX, IRKT, IVAT, MRKK, MRKV, MSRS, MTLR, NKHP, RBCM, RNFT, SFIN, SGZH, SMLT, SVAV, TGKN, UNAC, UWGN, VKCO, WUSH
+  2026-11-20 down 10:21 - 16:28  ABRD, AFLT, AKRN, APTK, AQUA, BANE, DELI, ELFV, ENPG, FEES, FLOT, GLRX, INCB, IRKT, KLVZ, KRSBP, LSNG, MRKZ, MSRS, MTLR, NKHP, RUAL, SGZH, UWGN, VEON-RX, VJGZ, VRSB, VTBR
+  2026-07-21 up   15:55 - 17:15  ALRS, APTK, BLNG, DIAS, ELFV, ETLN, IRKT, IVAT, KMAZ, KROT, MBNK, MSRS, MSTT, NFAZ, RBCM, RKKE, ROLO, RTKM, RTKMP, SOFL, TGKA, UNAC, UWGN, VSMO, WUSH
+  2026-07-22 up   10:05 - 12:00  ABIO, BLNG, CARM, CHGZ, GECO, GEMA, IVAT, LSNGP, LSRG, MRKC, MRKS, MRKU, MRKY, MRKZ, MSTT, NLMK, OZPH, RASP, RNFT, RUAL, SELG, SVAV, UNAC, UNKL, VRSB, YAKG, ZAYM
+  2026-06-26 down 10:49 - 17:05  AFLT, AKRN, APTK, BAZA, DIAS, FLOT, GEMA, KAZT, LSNG, MISBP, MRKC, MSTT, NKHP, NLMK, NSVZ, RBCM, RKKE, SFIN, SVAV, TGKN, TRMK, VKCO, VSMO, VSYDP, WUSH
+  2026-10-28 up   10:11 - 17:03  APTK, ASTR, EUTR, GLRX, IVAT, JNOSP, KZOS, LENT, LSRG, MBNK, MRKS, MTLRP, MVID, NKHP, NMTP, RNFT, SFIN, SGZH, SMLT, SVAV, TTLK, UWGN
+  2026-08-13 down 10:27 - 17:13  BANEP, BTBR, DVEC, ELFV, ETLN, EUTR, GAZP, INCB, KLVZ, LSNGP, LSRG, MOEX, MRKV, MRKY, MRKZ, OZPH, RAGR, RASP, RKKE, RNFT, ROLO, RTKM, UNAC
+  2026-08-06 down 11:48 - 12:43  BANE, DELI, EUTR, GAZP, GCHE, IRAO, IRKT, KMAZ, KZOSP, LIFE, LSNG, MRKY, MRKZ, NKHP, OZPH, PMSBP, RBCM, RKKE, RUAL, SVAV, TGKB, UPRO, WUSH
+  2026-08-12 down 10:08 - 17:30  AFLT, APTK, BTBR, DATA, DELI, IVAT, KROT, MAGN, MRKC, MRKS, MRKU, MRKV, MSNG, MSRS, NKHP, PMSBP, PRMD, RBCM, SVAV, VRSB, VSEH, VTBR
+  2026-10-14 down 10:57 - 15:55  BSPB, CARM, DIAS, DZRD, GEMC, IRKT, JNOS, MAGN, MGNT, MTLRP, MVID, RENI, ROLO, SFIN, SGZH, SVAV, SVCB, TTLK, UNAC, VSMO
+  2026-11-03 down 11:58 - 15:09  AFLT, FLOT, GEMC, IRKT, JNOS, KRKNP, KROT, MRKU, MTLRP, OGKB, PMSB, RENI, RTKM, RTKMP, SFIN, SVAV, TGKA, TGKN, UNAC, X5, ZAYM
+  2026-01-29 down 13:05 - 18:30  BSPBP, KLSB, LSNGP, MAGE, MRKC, MRKP, MRKV, MSNG, MSRS, PRFN, RAGR, ROLO, RUAL, RZSB, SELG, TGKB, TGKN, YAKG
+  2026-06-25 down 10:33 - 15:28  AKRN, BSPBP, DELI, GEMC, GTRK, KAZTP, MRKU, MSTT, MTLR, MTLRP, NKHP, RBCM, SGZH, TGKA, TTLK, UPRO
+  2026-04-24 down 13:24 - 15:20  AFKS, BSPBP, ETLN, FIXR, GEMC, GLRX, GTRK, MAGN, MRKU, MTLR, NKHP, PMSB, SGZH, SMLT, SVCB, TGKA, VKCO
+  2026-06-09 down 10:10 - 10:37  AQUA, ELFV, LIFE, LSNG, MGTS, MRKS, MSTT, NKNC, OZON, OZPH, PMSBP, POSI, PRMD, RTKM, RTKMP, TGKB, ZILL
+  2026-06-24 down 11:08 - 17:55  BANE, BELU, DZRD, IRKT, KRKNP, LIFE, MGKL, MRKU, MRKV, MTLRP, NKNCP, OZPH, POSI, SVAV, TGKA, TGKN, WUSH
+  2026-07-28 down 10:05 - 11:05  ALRS, ASTR, BSPB, BSPBP, BTBR, ELFV, ENPG, GCHE, IVAT, MRKZ, MSNG, OGKB, ROLO, TGKA, VSMO
+  2026-11-10 down 17:33 - 17:46  AFLT, ETLN, GLRX, IRKT, IVAT, KMAZ, LSNG, MAGN, MBNK, MGKL, MOEX, MRKK, MTLR, MTLRP, SVAV, UGLD
+  2026-11-02 down 11:17 - 16:33  AFLT, ASTR, BAZA, DIAS, IRKT, MRKZ, NKHP, NMTP, RENI, SIBN, TGKN, UKUZ, UNAC, UPRO, VEON-RX

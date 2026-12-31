@@ -1,0 +1,100 @@
+2025: 239 stocks, 60222 stock-days, 12734 pushes, own 9886
+OGKB check: 101656 common minutes of 101656, the same price in 100.0%
+candidate days, two or more own pushes: 1637, that is 2.7% of all stock-days
+
+stocks with the most candidate days
+  MRKY    31 of 260 days   Россети Юг
+  SVET    29 of 253 days   Светофор Групп
+  BRZL    26 of 253 days   Бурятзолото
+  MSTT    26 of 260 days   Мостотрест
+  LIFE    26 of 260 days   Фармсинтез
+  MRKU    25 of 260 days   Россети Урал
+  VEON-RX  24 of 253 days   VEON
+  BLNG    24 of 260 days   Белон
+  PMSBP   23 of 260 days   Пермэнергосбыт - акции привилегированные
+  NKHP    23 of 260 days   НКХП
+  MRKZ    23 of 260 days   Россети Северо-Запад
+  BSPBP   22 of 253 days   Банк Санкт-Петербург
+  RKKE    22 of 260 days   РКК Энергия им.С.П.Королева
+  OKEY    20 of 260 days   O'Key Group SA
+  LSNG    20 of 260 days   Россети Ленэнерго
+  VRSB    20 of 260 days   ТНС энерго Воронеж
+  IVAT    20 of 260 days   IVA Technologies
+  CARM    20 of 260 days   КарМани
+  MGTSP   19 of 260 days   МГТС - акции привилегированные
+  TTLK    19 of 260 days   Таттелеком
+  OGKB    18 of 260 days   Вторая генерирующая компания оптового рынка электроэнергии
+  ROLO    18 of 260 days   Русолово
+  VSMO    18 of 260 days   ВСМПО-АВИСМА
+  TGKN    17 of 260 days   ТГК-14
+  KROT    16 of 260 days   Красный Октябрь
+
+the strongest days: most pushes that came back, then most pushes
+ticker       date  pushes  up  down  returned  biggest  mln_rub
+ OMZZP 2025-03-20       7   5     2         6     5.65     5.32
+ SAGOP 2025-07-30       7   5     2         6     5.02     5.91
+  RUSI 2025-03-31       7   4     3         5     8.01     7.96
+ MISBP 2025-01-21       7   4     3         5     5.41     7.83
+  BRZL 2025-12-26       6   1     5         5     2.87     5.52
+  ASSB 2025-10-09       5   4     1         5     8.07    13.86
+  SVET 2025-11-17       5   3     2         5     7.41    29.94
+  BRZL 2025-01-23       5   3     2         5     4.37     7.00
+  CNTL 2025-02-05       6   4     2         4     6.44     9.94
+  EELT 2025-12-01       6   5     1         4     6.24     9.16
+  MRKS 2025-05-05       6   2     4         4     4.39    10.62
+  GEMA 2025-01-06       6   4     2         4     3.48     5.58
+  NSVZ 2025-09-01       6   5     1         4     3.48     8.61
+  KFBA 2025-08-04       5   4     1         4    10.61     4.63
+  IVAT 2025-07-25       5   2     3         4     5.19  1574.64
+  NSVZ 2025-03-19       5   5     0         4     3.63    28.16
+  ABRD 2025-04-04       5   2     3         4     2.75    13.90
+  CARM 2025-01-31       5   2     3         4     2.72    22.69
+  BLNG 2025-12-18       5   3     2         4     2.08     6.50
+  MGTS 2025-02-12       4   3     1         4    10.99     4.93
+  ASSB 2025-12-10       4   2     2         4     5.61     6.14
+  MRKY 2025-03-19       4   3     1         4     4.58    20.46
+  OKEY 2025-04-01       4   3     1         4     3.67     3.28
+  BRZL 2025-02-10       4   4     0         4     2.76     5.24
+  MGKL 2025-04-28       4   2     2         4     2.36    11.55
+ BSPBP 2025-02-28       5   1     4         3    16.18   203.50
+  NKSH 2025-03-10       5   2     3         3    10.82    11.48
+  KBSB 2025-01-22       5   3     2         3     9.13     6.46
+  LSNG 2025-04-10       5   2     3         3     9.04     7.67
+  AVAN 2025-01-14       5   3     2         3     7.98     8.15
+  TGKB 2025-06-04       5   4     1         3     5.65     9.47
+  AVAN 2025-02-25       5   5     0         3     5.12    11.09
+  ASSB 2025-10-13       5   3     2         3     5.05    13.00
+  TGKN 2025-06-04       5   3     2         3     4.00   148.78
+  NAUK 2025-02-25       5   3     2         3     3.65     4.38
+  LSNG 2025-02-17       5   3     2         3     3.60    16.56
+  MSTT 2025-12-18       5   4     1         3     3.39    39.89
+  RKKE 2025-06-03       5   4     1         3     2.58     5.58
+  LSNG 2025-01-08       5   2     3         3     2.03     7.26
+  CHMK 2025-03-31       4   1     3         3    11.66    26.58
+
+the same minutes in several companies: 3 or more others pushed the same way within 5 minutes, but the market stood still
+  2025-04-09 down 12:21 - 14:37  ABIO, ABRD, APTK, AQUA, BANE, CBOM, DIAS, EELT, ELFV, ENPG, ETLN, FEES, FESH, FIXR, GEMA, GEMC, GTRK, HYDR, IRKT, IVAT, KAZT, KLSB, KMAZ, KMEZ, KZOS, KZOSP, LEAS, LIFE, MRKC, MSRS, NKNCP, NSVZ, OZPH, PRFN, RKKE, SFIN, SVCB, T, TGKN, UWGN, VEON-RX, VSMO
+  2025-01-20 down 11:00 - 13:14  ABRD, BANEP, BLNG, CNRU, CNTL, CNTLP, DELI, ENPG, IRKT, KAZT, KMAZ, KRKNP, KZOS, LSNGP, LSRG, MDMG, MGTSP, MRKC, MRKP, MRKU, MRKY, MSTT, MTLRP, MVID, NAUK, NFAZ, ROLO, RTKM, RTKMP, SFIN, SGZH, TGKA, TGKB, TGKBP, TGKN, TTLK, UNAC, UTAR, VKCO, WUSH
+  2025-02-26 down 12:35 - 13:54  ABIO, ABRD, APTK, AQUA, CHMK, DVEC, ELFV, ETLN, EUTR, FESH, FIXR, GEMC, HIMCP, IVAT, KAZT, KAZTP, KMAZ, KMEZ, KZOS, LENT, LSNG, LVHK, MRKU, MSRS, MSTT, NKNCP, NLMK, NSVZ, PRFN, RTKMP, RZSB, SMLT, SVCB, SVET, TGKA, TGKB, UNAC, UNKL, UWGN, VRSB, VSMO, ZAYM
+  2025-04-04 down 13:16 - 17:54  ABRD, AFLT, APTK, AQUA, ASTR, BLNG, BRZL, ETLN, FESH, FIXR, GTRK, HNFG, IVAT, KAZT, KLSB, KRKNP, KZOS, KZOSP, LENT, MRKP, MVID, NAUK, NKSH, OKEY, OMZZP, OZPH, PHOR, ROLO, TGKA, TTLK, ZILL
+  2025-01-16 up   10:06 - 17:55  ASTR, BANE, BLNG, CNTLP, DIAS, DVEC, ELFV, GCHE, GMKN, GTRK, HNFG, HYDR, IRKT, KAZT, KAZTP, KLVZ, KROT, LSRG, MSNG, MVID, NSVZ, OGKB, ROLO, SELG, SFIN, TGKB, TGKBP, TRMK, TTLK, UNKL, UWGN, VSMO
+  2025-01-08 up   10:05 - 17:30  BLNG, DVEC, GCHE, IRKT, KLSB, KROT, LSNG, LVHK, MGTSP, MRKC, MRKS, MRKU, MRKV, MRKY, MRKZ, MSRS, POSI, RBCM, TGKB, TGKN, UNAC
+  2025-02-14 up   10:43 - 11:50  ABIO, CHGZ, DELI, DVEC, ELFV, ETLN, EUTR, GEMA, KAZT, KAZTP, KRKNP, KZOSP, LIFE, LSNG, LSRG, MRKY, MVID, NKHP, OGKB, RTGZ, SAGO, SAGOP, TGKA, TGKN, TTLK, UPRO, VSEH, ZAYM
+  2025-02-26 up   10:05 - 10:36  ABRD, AKRN, ASTR, CNTL, CNTLP, DELI, EELT, KAZTP, KLVZ, KROT, KZOS, LVHK, MGTSP, MRKV, MSTT, NAUK, NKNC, PMSBP, PRFN, RAGR, RENI, SAREP, SVET, TGKN, VSMO, ZILL
+  2025-09-12 down 13:27 - 16:41  CBOM, DELI, DIAS, ELFV, GTRK, HNFG, IRKT, IVAT, LIFE, LSNGP, LSRG, MGTSP, MSNG, MSRS, MTLR, NKNC, OMZZP, PLZL, SAGOP, SELG, SGZH, SOFL, UNAC, VEON-RX, VRSB
+  2025-10-15 up   10:31 - 13:02  ELFV, FEES, HYDR, IRAO, LSNG, LSNGP, MRKC, MRKP, MRKS, MRKU, MRKV, MRKY, MRKZ, MSNG, MSRS, NVTK, PMSB, PMSBP, RZSB, TGKA, TGKN, UPRO
+  2025-02-24 up   10:11 - 12:05  ASSB, CBOM, DVEC, KAZT, KMAZ, LVHK, MRKC, MRKK, MRKP, MRKS, MRKU, MRKV, MRKY, MRKZ, MSRS, MSTT, PMSB, TGKB, TGKBP
+  2025-07-25 up   13:55 - 15:22  ABIO, BLNG, GEMC, GTRK, IRKT, KFBA, KROT, KZOS, MGNT, MGTSP, MRKY, MSTT, NKHP, NMTP, NSVZ, RBCM, RKKE, ROLO, SOFL, SVAV, UWGN, VSEH
+  2025-02-14 down 13:26 - 16:30  AFKS, BANE, ETLN, EUTR, FESH, FIXR, GCHE, KZOSP, LIFE, MGNT, MISBP, MRKP, MSRS, MTLR, OZPH, SGZH, SMLT, TGKA, TGKB, TRMK, UNKL
+  2025-02-20 up   10:05 - 13:58  BLNG, CHGZ, CNTL, CNTLP, DIOD, FIXR, HEAD, KROT, KROTP, MGTSP, MSTT, MTLRP, NSVZ, RBCM, RNFT, ROLO, RUSI, TTLK, UNKL, UTAR, YAKG
+  2025-10-09 down 11:21 - 11:32  BANE, CBOM, DELI, ETLN, FIXR, GEMC, HYDR, LIFE, MRKY, MSRS, MSTT, OGKB, OZPH, RKKE, SOFL, TGKB, TGKN, UWGN, VKCO, WUSH, YAKG
+  2025-01-22 up   10:17 - 18:29  ABRD, AFKS, CBOM, HNFG, KROT, KROTP, LENT, MGKL, NKSH, NNSB, NNSBP, RENI, SAREP, SGZH, SNGS, TNSE, VRSB, VRSBP, YRSB
+  2025-03-07 down 17:11 - 18:22  APTK, BSPBP, DIOD, HYDR, IRKT, IVAT, KAZT, KMEZ, KZOSP, LVHK, NKNC, OKEY, OZPH, POSI, RASP, SVET, TGKB, VTBR, YAKG, ZAYM
+  2025-06-06 up   10:05 - 13:31  AFKS, BANE, BSPBP, ETLN, GTRK, LENT, MRKS, MRKY, MRKZ, MTLR, MTLRP, RBCM, RENI, SMLT, SVCB, VTBR, WUSH, ZILL
+  2025-03-19 up   10:27 - 11:36  BLNG, CHGZ, DVEC, GTRK, KROT, KROTP, MGTSP, MRKV, MSTT, NFAZ, NSVZ, OZPH, RKKE, TTLK, UNKL
+  2025-07-28 up   10:56 - 13:11  ALRS, ASTR, CNTL, GTRK, LIFE, LSNG, MDMG, MRKC, NSVZ, RAGR, RKKE, SVAV, UWGN, VGSB, VRSB, WUSH
+  2025-03-18 up   10:46 - 14:07  BLNG, MGKL, MRKY, MRKZ, MTLR, NAUK, NFAZ, NKSH, NSVZ, RKKE, UNKL, VSMO
+  2025-06-02 up   17:36 - 18:22  ABRD, AFKS, BSPBP, CBOM, GEMC, HEAD, MRKU, MSTT, MTLRP, MVID, RBCM, RENI, RNFT, ROLO, RZSB, SVET, UWGN
+  2025-01-20 up   10:15 - 13:33  ASSB, BSPBP, CNTL, CNTLP, DELI, EELT, GEMC, JNOS, JNOSP, KLSB, KZOS, LSNG, MISBP, TASB, TASBP, VRSB
+  2025-06-06 down 13:21 - 15:35  AFKS, ASTR, CHMF, GEMC, GTRK, MTLRP, NVTK, PLZL, RKKE, SGZH, SMLT, SVCB, TRMK
+  2025-01-09 down 10:24 - 11:47  ASTR, CNTLP, ELFV, FEES, HNFG, KLVZ, KROT, LIFE, MBNK, MRKK, MRKV, NSVZ, PMSBP, TGKBP

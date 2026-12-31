@@ -1,0 +1,102 @@
+currencies and IMOEXF, 2023 - November 2026: 171 jumps, 5 minutes later returned 48%
+
+2025: 102 stocks, 253 days
+all jumps, whole day: 21308 jumps, 5 minutes later returned 31% (a third or less is left), held 38% (two thirds or more)
+own, main session:    10426 jumps, 5 minutes later returned 31% (a third or less is left), held 35% (two thirds or more)
+own, 2% or more:      1001 jumps, 5 minutes later returned 37% (a third or less is left), held 23% (two thirds or more)
+own spikes in the main session: 3720, 15 a day in all stocks, 2% or more 459, median turnover of the minute 6.9 mln, up 45%
+  per stock: median 24.0  most: {'DATA': 196, 'PRMD': 150, 'OZPH': 144, 'IVAT': 130, 'RAGR': 123, 'CNRU': 97, 'GEMC': 97, 'FIXR': 89}
+  place: {'OGKB': (40, 29), 'MVID': (84, 9), 'VSMO': (18, 65), 'WUSH': (73, 16), 'RAGR': (123, 5)}
+own pushes 3923: a spike is inside 535 of them (14%). Of 3720 spikes 610 are inside a push (16%)
+  days with two own pushes: 536, any spike on 227 (42%), on other days 9%. If the days of spikes are scattered inside the month: 80, at most 110
+  days with two own pushes: 536, a spike outside pushes on 152 (28%), on other days 8%. If the days of spikes are scattered inside the month: 67, at most 96
+
+2026: 101 stocks, 257 days
+all jumps, whole day: 19406 jumps, 5 minutes later returned 31% (a third or less is left), held 37% (two thirds or more)
+own, main session:    9937 jumps, 5 minutes later returned 32% (a third or less is left), held 35% (two thirds or more)
+own, 2% or more:      1503 jumps, 5 minutes later returned 34% (a third or less is left), held 27% (two thirds or more)
+own spikes in the main session: 3520, 14 a day in all stocks, 2% or more 652, median turnover of the minute 9.2 mln, up 49%
+  per stock: median 24.0  most: {'GLRX': 233, 'BTBR': 147, 'UGLD': 121, 'DATA': 107, 'SFIN': 104, 'BAZA': 100, 'RAGR': 81, 'OGKB': 81}
+  place: {'OGKB': (81, 7), 'MVID': (40, 28), 'VSMO': (1, 101), 'WUSH': (73, 13), 'RAGR': (81, 7)}
+own pushes 4610: a spike is inside 532 of them (12%). Of 3520 spikes 607 are inside a push (17%)
+  days with two own pushes: 689, any spike on 262 (38%), on other days 8%. If the days of spikes are scattered inside the month: 89, at most 121
+  days with two own pushes: 689, a spike outside pushes on 173 (25%), on other days 8%. If the days of spikes are scattered inside the month: 72, at most 104
+
+the 17 listed cases against the days around them
+one-minute spike       listed 2 of 17   other days 90 of 423 (21%)   random sets with as many: 91539 of 100000
+
+the biggest own spikes of 4.5% and more
+ticker        day clock   went  closed  closed_next  left_5  left_60  mln_rub
+  RAGR 2025-05-14 10:13 -13.77   -3.48        -4.21    0.26     0.19   224.26
+  MRKC 2025-01-17 12:03  -9.31   -2.90        -1.85    0.21     0.09    17.10
+  RBCM 2025-08-06 17:32  -9.30   -2.53        -2.68    0.29     0.23    13.82
+  MSRS 2026-05-26 11:40   8.69    4.84         2.86    0.26     0.45    16.63
+  MVID 2026-03-24 16:05   8.23    3.74         1.45   -0.04     0.04    76.66
+  EUTR 2026-08-05 17:21  -7.26   -3.36         0.00   -1.78    -1.89    11.83
+  MTLR 2025-10-30 17:42   7.25    3.83         1.14   -0.24    -0.49   159.18
+  MVID 2026-02-06 18:34   7.06    3.06         0.81    0.07    -0.04    36.10
+  TGKN 2026-07-27 16:20   7.05    6.00         1.04    0.22     0.18     1.59
+  ELFV 2025-11-12 12:02  -7.01   -2.98         1.86   -0.62    -0.31   101.51
+  SFIN 2026-04-10 18:15  -6.88   -4.79        -1.61    0.32    -1.21   166.47
+ MTLRP 2026-07-07 12:44   6.67    3.77         0.00   -0.39    -0.61    55.30
+  MVID 2025-03-10 13:13   6.54    0.87         1.74    0.25     0.28    26.33
+  MRKC 2025-10-09 17:35   6.42    2.02         2.52    0.40     0.50    16.77
+  WUSH 2026-06-22 15:22  -6.31   -2.36        -0.22   -0.22    -0.37    18.60
+  LSRG 2026-12-14 11:12   6.22    5.01         1.02    0.44     0.97    20.84
+  UGLD 2026-01-29 10:07  -5.94   -4.74        -1.72    0.37     1.29   483.18
+  OGKB 2026-07-14 18:12   5.91    2.90         1.34    0.30     0.32     4.42
+  RAGR 2026-07-24 18:34   5.56    1.05         3.43    0.66     1.14    42.54
+  SFIN 2026-07-21 16:26   5.42    1.23         2.60    0.30     1.46    53.78
+  MBNK 2025-05-20 12:11   5.41    1.11         2.17    0.44     0.28    13.20
+  EUTR 2026-07-21 17:51  -5.28   -1.55        -2.69    0.18     1.59    11.65
+  GTRK 2025-09-16 12:47  -5.24   -1.38        -1.34    0.26     0.46    12.10
+  MVID 2025-07-09 11:51   5.12    0.52         0.12    0.03    -0.06    24.69
+  SVAV 2026-07-22 12:02   5.11    2.29         1.62    0.40     1.29    14.41
+  LEAS 2025-01-20 18:00  -5.06   -1.50        -1.60    0.35     0.14    43.57
+  UNAC 2026-07-20 15:18   5.00    1.05         1.05    0.21     0.47     3.35
+  LKOH 2025-07-09 15:18   4.99    0.32         0.77    0.10     0.01   663.74
+  ETLN 2025-10-24 13:34  -4.97   -1.89        -1.49    0.35     0.50     5.64
+  AQUA 2025-02-10 11:59   4.95    1.36         1.51    0.70     1.06    22.84
+  UGLD 2026-05-26 10:44  -4.81   -3.09        -0.83    0.30     0.09   160.09
+  SMLT 2025-08-21 13:11  -4.78   -2.02        -0.86   -0.25    -0.55   491.21
+  RAGR 2025-04-23 15:38  -4.77   -2.46        -1.46    0.44     0.16   537.55
+  CBOM 2026-04-13 17:20   4.76    2.49        -0.09   -0.25     0.66   134.79
+  SFIN 2025-05-02 10:09   4.74    1.06         0.28    0.08     0.14    38.66
+  MVID 2026-09-21 12:01   4.72    2.42         0.77   -0.05    -0.51    22.91
+  UWGN 2026-07-21 16:13   4.68    1.20         1.92    1.10     0.62     9.98
+ LSNGP 2025-05-29 18:26   4.64    0.90         0.92    0.04    -0.02    14.76
+  MTLR 2026-10-07 15:33   4.63    1.32         0.92    0.38     0.51    99.99
+  OZPH 2025-01-03 10:19   4.63   -1.02       -10.87   -1.46    -2.46    38.71
+  LSRG 2026-05-21 17:35   4.63    1.04         1.17    0.17     0.49    10.32
+  BAZA 2026-02-03 17:57   4.62    2.70        -0.08   -0.76    -1.49     3.20
+  DELI 2025-09-11 16:36   4.59    1.35         1.20    0.04     0.18    27.00
+
+own spikes of 1% or more in Lukoil, Sber, Gazprom, Rosneft, T, Novatek with 100 mln+ in the minute
+ticker        day clock  went  closed  left_5  mln_rub
+  LKOH 2025-07-09 15:18  4.99    0.32    0.10   663.74
+  GAZP 2026-09-10 12:18 -1.88   -0.67    0.16   589.25
+  ROSN 2025-01-13 10:28 -1.65   -1.28    0.13   238.62
+  LKOH 2026-11-24 14:45 -1.50   -0.49    0.32   258.28
+  GAZP 2025-05-21 18:00  1.44    0.27    0.15   533.02
+  LKOH 2026-07-07 18:00  1.35    1.26    0.44   132.91
+  GAZP 2026-11-12 17:20  1.32    0.46   -0.07   818.92
+  NVTK 2025-01-13 18:38 -1.30   -0.10   -0.02   241.18
+  LKOH 2025-11-18 11:17 -1.30   -0.40    0.10   212.49
+  LKOH 2025-02-13 11:01 -1.29   -1.29    0.08   123.32
+  GAZP 2025-05-19 18:29 -1.26   -0.72    0.19   345.61
+  GAZP 2025-05-21 11:03 -1.12   -0.63    0.53   381.88
+  ROSN 2025-01-10 13:08  1.09    0.96   -0.05   147.47
+  LKOH 2025-02-13 16:11  1.08    0.51    1.08   195.51
+  LKOH 2026-12-08 16:34  1.05    0.44    1.02   142.80
+  GAZP 2025-04-10 16:40 -1.05   -0.31    0.14   201.50
+  GAZP 2026-08-10 15:02  1.05    0.62    0.36   252.82
+  ROSN 2026-10-06 11:48 -1.04   -0.54    0.19   194.20
+  GAZP 2026-09-18 15:27  1.03    0.06    1.48   671.15
+  GAZP 2025-01-16 16:38  1.03    0.17    0.71   260.43
+  SBER 2026-07-27 17:54  1.03    0.22   -0.10   279.15
+  GAZP 2025-04-02 14:38 -1.03   -0.33   -0.04   314.27
+  GAZP 2025-05-05 18:30 -1.02   -0.57   -0.22   341.34
+  NVTK 2026-02-18 12:54 -1.02   -0.50    0.36   121.54
+  LKOH 2025-01-10 13:24 -1.01   -0.29    0.94   240.01
+  SBER 2026-09-02 15:27 -1.00   -0.25    0.93   312.02
+  ROSN 2025-09-02 13:02 -1.00   -0.08   -0.02   165.19
