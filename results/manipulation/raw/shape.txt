@@ -1,0 +1,81 @@
+days from the list:
+      date ticker start   top direction  size_%  mln_rub  gone_%  returned  minutes_to_return
+2023-07-18   KLSB 10:12 10:20        up    4.27    18.01      44     False                NaN
+2023-07-18   KLSB 17:59 18:08        up    3.46    13.45      85      True                4.0
+2023-07-18   VRSB 10:09 10:15        up    7.10    20.15      46     False                NaN
+2023-07-18   VRSB 12:51 12:59        up    2.45    12.86      37     False                NaN
+2023-07-18   VRSB 18:29 18:38        up    8.34    50.72       0     False                NaN
+2023-08-08   MRKV 10:06 10:11        up    7.27    48.88      90      True               29.0
+2023-08-08   MRKV 11:56 12:05        up    2.66    18.66      88      True                6.0
+2023-08-08   MRKV 13:10 13:19        up    3.04    18.89      87      True                5.0
+2023-09-04   CHMK 12:23 12:32        up    2.67    34.02      63     False                NaN
+2023-10-24   NSVZ 15:41 15:46        up    2.91     4.25      36     False                NaN
+2023-10-24   NSVZ 16:37 16:44        up    1.62     4.50      68      True               55.0
+2023-10-27   KLSB 10:05 10:14        up    1.81     3.79      66     False                NaN
+2023-10-27   KLSB 10:33 10:41        up    1.56     3.46      66     False                NaN
+2023-10-27   KLSB 11:23 11:30        up    2.40    10.81     138      True                7.0
+2023-10-27   KLSB 13:29 13:33      down    5.08     7.17      42     False                NaN
+2023-11-01   KROT 14:49 14:58        up    3.72     9.11     109      True               26.0
+2024-01-26  PMSBP 10:24 10:33        up    3.58     6.21      71      True               46.0
+
+all 17 cases
+push up                listed 8 of 17   other days 105 of 423 (25%)   random sets with as many: 3564 of 100000
+push up and return     listed 6 of 17   other days 68 of 423 (16%)   random sets with as many: 4333 of 100000
+push down              listed 1 of 17   other days 45 of 423 (11%)   random sets with as many: 86984 of 100000
+push down and return   listed 0 of 17   other days 18 of 423 (4%)   random sets with as many: 100000 of 100000
+
+without Krasny Oktyabr, the rule was made from it
+push up                listed 7 of 16   other days 98 of 396 (25%)   random sets with as many: 6979 of 100000
+push up and return     listed 5 of 16   other days 64 of 396 (16%)   random sets with as many: 10055 of 100000
+push down              listed 1 of 16   other days 40 of 396 (10%)   random sets with as many: 84256 of 100000
+push down and return   listed 0 of 16   other days 17 of 396 (4%)   random sets with as many: 100000 of 100000
+
+two or more pushes up on the same day (RBC: he did it several times per session)
+all 17 cases           listed 5 of 17   other days 21 of 423 (5%)   random sets with as many: 167 of 100000
+without KROT           listed 5 of 16   other days 20 of 396 (5%)   random sets with as many: 150 of 100000
+no KROT, no 18 July    listed 3 of 14   other days 18 of 344 (5%)   random sets with as many: 3714 of 100000
+ticker       date  listed  pushes  biggest
+  KLSB 2023-07-18    True       2     4.27
+  VRSB 2023-07-18    True       3     8.34
+  KLSB 2023-07-19   False       3    13.24
+  VRSB 2023-07-19   False       2     4.44
+  MRKV 2023-08-08    True       3     7.27
+  MRKV 2023-08-09   False       2     5.21
+  CHMK 2023-08-11   False       2     6.98
+  CHMK 2023-09-05   False       2     4.61
+  MRKZ 2023-09-11   False       2     7.00
+  NSVZ 2023-09-27   False       2     4.22
+  SFIN 2023-09-29   False       2     1.42
+  KLSB 2023-10-17   False       2     2.56
+  NSVZ 2023-10-24    True       2     2.91
+  KLSB 2023-10-25   False       2     2.12
+  KROT 2023-10-25   False       2     2.83
+  KLSB 2023-10-27    True       3     2.40
+  NKHP 2023-11-13   False       2     4.92
+  NKHP 2023-11-22   False       2     4.22
+  NKHP 2023-11-28   False       2     7.17
+  MRKS 2023-11-29   False       2     6.49
+  NKHP 2023-12-19   False       2     5.41
+ PMSBP 2024-01-03   False       2     5.67
+  NKHP 2024-01-11   False       3     5.71
+  HNFG 2024-01-12   False       2     4.46
+  NKHP 2024-01-17   False       2     3.49
+ PMSBP 2024-01-22   False       3     2.66
+
+same count with softer and stricter rules, push up, without Krasny Oktyabr
+{'least': 0.7, 'times_move': 3, 'times_money': 3}
+push up                listed 10 of 16   other days 140 of 396 (35%)   random sets with as many: 2655 of 100000
+push up and return     listed 9 of 16   other days 95 of 396 (24%)   random sets with as many: 700 of 100000
+two or more pushes up  listed 6 of 16   other days 37 of 396 (9%)   random sets with as many: 293 of 100000
+{'least': 1.0, 'times_move': 3, 'times_money': 3}
+push up                listed 9 of 16   other days 131 of 396 (33%)   random sets with as many: 4521 of 100000
+push up and return     listed 8 of 16   other days 87 of 396 (22%)   random sets with as many: 1188 of 100000
+two or more pushes up  listed 6 of 16   other days 33 of 396 (8%)   random sets with as many: 159 of 100000
+{'least': 1.5, 'times_move': 5, 'times_money': 5}
+push up                listed 7 of 16   other days 92 of 396 (23%)   random sets with as many: 5165 of 100000
+push up and return     listed 5 of 16   other days 58 of 396 (15%)   random sets with as many: 7197 of 100000
+two or more pushes up  listed 5 of 16   other days 19 of 396 (5%)   random sets with as many: 115 of 100000
+{'least': 2.0, 'times_move': 5, 'times_money': 10}
+push up                listed 5 of 16   other days 53 of 396 (13%)   random sets with as many: 5581 of 100000
+push up and return     listed 3 of 16   other days 33 of 396 (8%)   random sets with as many: 15628 of 100000
+two or more pushes up  listed 1 of 16   other days 8 of 396 (2%)   random sets with as many: 29317 of 100000

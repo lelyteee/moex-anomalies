@@ -19,13 +19,15 @@ To check that it's not luck, I took a random day from the same table for every c
 
 **3. A simple search rule doesn't work.** If I look for "up 5% and turnover 3×" in all 424 days, I get these 4 days and 17 more that are not on the list.
 
-**4. The shape inside the day can say more than the numbers for the day.** On 1 November Krasny Oktyabr rose only 2.2%. But inside the day it looks like [scheme 3](schemes.md#3-pump-with-your-own-trades): at 14:51 the price jumped from 2768, by 14:58 it was at 2871, then it slid to 2794, and at 15:26 it fell to 2767 in one minute with a turnover of 2.5 mln rubles.
+**4. The shape inside the day can say more than the numbers for the day.** On 1 November Krasny Oktyabr rose only 2.2%. But inside the day it looks like [scheme 3](schemes.md#3-pump-with-your-own-trades): at 14:51 the price jumped from 2768, by 14:58 it was at 2871, then it slid to 2794, and at 15:26 it fell to 2767 in one minute with a turnover of 2.5 mln rubles ([by minute](days/2023-11-01_KROT.md)).
 
 <img src="img/2023-11-01_KROT.svg" width="800" alt="Krasny Oktyabr, 1 November 2023, price and turnover by minute">
 
 **5. The price doesn't always come back.** After 5 trading days 7 of 17 were lower than before the pump.
 
 **6. On 18 July two stocks from the list went up almost at the same time,** and six other power sales companies stood still ([details](days/2023-07-18_KLSB_VRSB.md)).
+
+**7. Inside the day the best sign is several pushes up.** 5 of 16 days from the list have it and only 5% of ordinary days. One push says nothing, it happens on every fourth ordinary day too. [Pushes inside the day](shape.md)
 
 ## How it differs from spikes
 
@@ -53,7 +55,7 @@ A spike can be just a mistake. A pump needs time for other buyers to come.
 | [17 Oct 2023](img/2023-10-17_SFIN.svg) | SFI | +2.0% | 4 of 26 | +2.2% | 0.6× | 15 of 26 | +6.6% |
 | [24 Oct 2023](img/2023-10-24_NSVZ.svg) | Nauka-Svyaz | +0.7% | 7 of 26 | +2.6% | 2.0× | 6 of 26 | −4.6% |
 | [27 Oct 2023](img/2023-10-27_KLSB.svg) | Kaluga Sales Company | −1.7% | 22 of 27 | +5.5% | 4.1× | 1 of 27 | −6.6% |
-| [1 Nov 2023](img/2023-11-01_KROT.svg) | Krasny Oktyabr | +2.2% | 2 of 27 | +5.0% | 1.2× | 8 of 27 | −1.4% |
+| [1 Nov 2023](days/2023-11-01_KROT.md) | Krasny Oktyabr | +2.2% | 2 of 27 | +5.0% | 1.2× | 8 of 27 | −1.4% |
 | [20 Nov 2023](img/2023-11-20_IRKT.svg) | Yakovlev | +1.8% | 5 of 25 | +5.9% | 1.5× | 8 of 25 | −13.4% |
 | [13 Dec 2023](img/2023-12-13_MRKS.svg) | Rosseti Siberia | +5.8% | 7 of 27 | +10.2% | 2.2× | 9 of 27 | +28.6% |
 | [13 Dec 2023](img/2023-12-13_NKHP.svg) | NKHP | +3.9% | 9 of 27 | +7.7% | 1.2× | 13 of 27 | +25.0% |
@@ -66,13 +68,17 @@ A spike can be just a mistake. A pump needs time for other buyers to come.
 
 ## Where the days come from and how I check
 
+**Why this case.** Usually the Bank of Russia gives only a year or a quarter. Here it named both the stocks and the exact days, so I can check them.
+
 **The days.** The Bank of Russia published the days when one person manipulated stocks ([case No. 177](https://www.cbr.ru/inside/inside_detect/table/?year=2024), in Russian). [RBC writes](https://www.rbc.ru/quote/amp/news/6759de2a9a794796d9df8c9b) that he ran a Telegram channel. In 17 cases he pumped the price with his own trades, sometimes several times a day, in 10 he spread false information. I haven't looked at these 10 yet.
 
-**The check.** I compare the day with the days around it for the same stock: 30 days before and 7 after. Moscow time, main session, 10:00 – 18:39.
+**The check.** I compare the day with the days around it for the same stock: 30 days before and 7 after. I take more days before, because after a pump the stock itself gets restless and is a bad "ordinary" one. Moscow time, main session, 10:00 – 18:39.
 
 **Numbers:** [raw/all_days.txt](raw/all_days.txt).
 
 ## What else is here
 
 - [Known schemes](schemes.md): how people manipulate, step by step, and where the profit comes from. Examples from the US and Russia.
+- [Pushes inside the day](shape.md): the rule I use to look for a pump and how it worked.
+- [OGK-2, 2025](ogk2.md): the Bank of Russia didn't name the days, so I look for them myself.
 - `days/`: details for single days, with charts.

@@ -201,7 +201,7 @@ All of it took about 2/3 of a second.
 
 ## Russian cases without dates
 
-The days are not named, so I can't check them on candles.
+The days are not named. For OGK-2 I tried to [find them myself](ogk2.md).
 
 **OGK-2, 2025.** Scheme 3 in both directions. Two people bought, pumped the price and sold at the top. Or they sold, pushed the price down and bought back cheaper. Several times per session, more than 10,000 trades. [Bank of Russia](https://www.cbr.ru/press/pr/?file=639234244569087880PNP.htm) (in Russian).
 

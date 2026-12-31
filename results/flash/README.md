@@ -41,7 +41,7 @@ RVI by year (daily close): 2021 27.5, 2022 60.6, 2023 29.9, 2024 28.8, 2025 38.5
 
 ## Detector
 
-The news only shows the cases someone noticed. So I took every minute since Jan 2022 for the dollar and yuan (spot and perpetual futures) and IMOEXF, 3.4 million minutes.
+The news only shows the cases someone noticed. So I took every minute since Jan 2022 for the dollar and yuan (spot and perpetual futures) and IMOEXF, 3.4 million minutes. I chose these instruments from my own experience: they are where I remember such spikes.
 
 A spike = a minute that went at least 0.7% and at least 20× the typical minute of this instrument in this month, came back within a third of the jump by its close or the next minute's close, with volume at least 5× the median minute of the day. The first 5 minutes of every session and 10:25–11:00 on decision days are counted separately: the first is the normal mess at the open, the second is the rate news.
 

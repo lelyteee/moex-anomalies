@@ -10,6 +10,8 @@ Times are UTC: the decision is at **10:30 UTC = 13:30 Moscow**, the press confer
 
 <img src="img/volume.svg" width="800" alt="Trading volume in the last half hour before the release">
 
+I took big stocks and made them different on purpose: the rate matters a lot for Sber and VTB, and much less for Lukoil, Gazprom and Rosneft.
+
 Median of SBER, VTBR, LKOH, GAZP, ROSN and IMOEXF, 1 is an average minute of 10:00–10:24 on the same day. I can't take the norm later than 10:24: 10:25–10:29 are the minutes I'm checking, and after 10:30 it's already the reaction. Volume starts to grow about five minutes before the release, and the last minute is about 4× normal. On control days nothing happens.
 
 On the right is the average of the last five minutes, one line is one meeting. It's 2.10 on decision days and 0.92 a week earlier, difference 1.19 [0.57; 1.90] (the 95% interval in brackets), and it went up on 21 of 27 meetings. The interval comes from **bootstrap**: many times I pick dates at random from my list (one date can be picked twice), count again each time and see how the result moves. 95% of the answers are inside the interval ([more](../../METHODS.md)). Before July 2023 there was nothing like this (1.02 and 1.16).
