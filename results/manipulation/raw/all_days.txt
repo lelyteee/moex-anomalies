@@ -1,0 +1,57 @@
+      date ticker  day_%    place  high_%  mln_rub  times_median place_turnover  rise_5min_%  week_later_%
+2023-07-14   WUSH    0.2 13 of 27     0.8     42.1           0.5       26 of 27         0.27          -1.0
+2023-07-18   KLSB   11.4  2 of 26    12.5    190.8           9.2        4 of 26         3.23          40.3
+2023-07-18   VRSB   23.2  1 of 26    24.6    393.6          31.8        2 of 26         6.96          44.2
+2023-08-08   MRKV    9.3  1 of 26    10.6    417.3           6.5        2 of 26         7.01           8.1
+2023-09-04   CHMK    5.0  3 of 25     8.6    314.7           3.9        3 of 25         4.16          -4.0
+2023-10-10   MRKZ    0.9  9 of 26     3.1     63.4           0.7       19 of 26         2.32           2.0
+2023-10-17   SFIN    2.0  4 of 26     2.2     30.3           0.6       15 of 26         1.39           6.6
+2023-10-24   NSVZ    0.7  7 of 26     2.6     55.5           2.0        6 of 26         2.82          -4.6
+2023-10-27   KLSB   -1.7 22 of 27     5.5    112.4           4.1        1 of 27         2.23          -6.6
+2023-11-01   KROT    2.2  2 of 27     5.0     32.6           1.2        8 of 27         2.49          -1.4
+2023-11-20   IRKT    1.8  5 of 25     5.9    267.5           1.5        8 of 25         1.73         -13.4
+2023-12-13   MRKS    5.8  7 of 27    10.2     61.4           2.2        9 of 27         3.34          28.6
+2023-12-13   NKHP    3.9  9 of 27     7.7    114.8           1.2       13 of 27         2.79          25.0
+2024-01-22   NKHP    2.7  4 of 23     3.0    114.8           0.9       12 of 23         1.97           1.7
+2024-01-26  PMSBP    1.5  5 of 25     3.9     20.2           3.2        3 of 25         3.49           1.7
+2024-01-30   HNFG    0.5 13 of 24     0.8     40.5           0.9       16 of 24         0.84           2.3
+2024-02-14   HNFG    1.3  5 of 27     1.5     71.4           1.3        8 of 27         0.85          -2.3
+
+average place of the 17 days, 0 = weakest, 0.5 = ordinary, 1 = strongest
+day_%              0.77   random sets that are as high: 4 of 100000
+minus_index_%      0.76   random sets that are as high: 5 of 100000
+high_%             0.71   random sets that are as high: 104 of 100000
+turnover           0.67   random sets that are as high: 833 of 100000
+max_5min_turnover  0.60   random sets that are as high: 6920 of 100000
+rise_5min_%        0.64   random sets that are as high: 2559 of 100000
+rise_30min_%       0.64   random sets that are as high: 2650 of 100000
+next_day_%         0.64   random sets that are as high: 2594 of 100000
+
+days with a higher close: 16 of 17, on ordinary days 50%
+
+424 different days in all tables
+price +5% or more and turnover 3x or more: 4 listed days, 17 others
+price +3% or more and turnover 2x or more: 5 listed days, 39 others
+price +2% or more and turnover 1x or more: 7 listed days, 64 others
+      date ticker  day_%  times  listed
+2023-07-18   KLSB   11.4    9.2    True
+2023-07-18   VRSB   23.2   31.8    True
+2023-07-19   KLSB   27.8  103.0   False
+2023-07-19   VRSB   21.2   77.5   False
+2023-07-25   KLSB    6.1    6.8   False
+2023-07-28   MRKV    7.3    8.7   False
+2023-08-08   MRKV    9.3    6.5    True
+2023-08-09   MRKV    7.0    5.1   False
+2023-08-11   CHMK    7.8    4.0   False
+2023-09-04   CHMK    5.0    3.9    True
+2023-09-25   MRKZ   22.3   10.8   False
+2023-11-01   IRKT   14.0    5.5   False
+2023-11-15   IRKT    9.1    7.7   False
+2023-11-16   NKHP   19.2    7.0   False
+2023-11-22   NKHP    9.9    3.4   False
+2023-11-28   MRKS   24.4   11.4   False
+2023-11-29   MRKS   20.4   16.8   False
+2023-12-01   MRKS    9.8    6.2   False
+2023-12-19   MRKS    9.9    3.1   False
+2023-12-19   NKHP    7.5    5.1   False
+2024-01-11   NKHP   13.5    5.2   False

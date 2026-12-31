@@ -25,6 +25,12 @@ Before the meeting of 18 December 2026 I wrote down three predictions, two of th
 
 I found **171 jumps on 103 days**. After five minutes 82 of them came back and 46 stayed. From the 12 biggest 11 came back. Candles can't show if it was a mistake, a thin market or someone did it on purpose. [Jumps](results/flash/)
 
+## Manipulation
+
+<img src="results/manipulation/img/2023-11-01_KROT.svg" width="800" alt="Krasny Oktyabr, 1 November 2023">
+
+I took 17 cases where the Bank of Russia found a pump. In **16 of 17** the price closed higher than the day before, on ordinary days it happens half the time. But only 4 of 17 stand out on their own. [Manipulation](results/manipulation/)
+
 How I count intervals, betas and control days is in [METHODS.md](METHODS.md).
 
 ## Topics
@@ -35,6 +41,7 @@ How I count intervals, betas and control days is in [METHODS.md](METHODS.md).
 | [Before and around the decision](results/pre_decision/) | Pre-release movements, stocks and government bonds, and the press conference |
 | [Sectors](results/sectors/) | How different groups of stocks move relative to IMOEX |
 | [Flash spikes](results/flash/) | One-minute jumps and what prices do afterward |
+| [Manipulation](results/manipulation/) | Known schemes and the days found by the Bank of Russia |
 
 ## Structure
 
@@ -47,4 +54,5 @@ results/key_rate/             reaction to the decision
 results/pre_decision/         week before, bonds, banks, press conference
 results/sectors/              which sectors react to the rate
 results/flash/                one-minute spikes
+results/manipulation/         known schemes and days from the Bank of Russia list
 ```
